@@ -1244,12 +1244,12 @@ footer a{color:var(--accent)}
     <div class="sec-head">
       <div class="sec-title">03 — Projetos</div>
       <h2>O carro-chefe: Sasyra</h2>
-      <p class="lead">Meu projeto principal é software, mas ele nasce da minha primeira formação: <strong>Análise e Desenvolvimento de Sistemas</strong>. É um sistema real de saúde em que cada atendimento vira dado estruturado e analisável.</p>
+      <p class="lead">Meu projeto principal é <strong>Health Tech</strong>: une o domínio clínico e fisioterapêutico ao desenvolvimento de software (React/Vite). É um sistema real de saúde em que cada atendimento vira dado estruturado e analisável.</p>
     </div>
 
     <div class="spotlight reveal">
       <div>
-        <span class="flag">★ Carro-chefe</span>
+        <span class="flag">★ Carro-chefe · Health Tech</span>
         <h3>Sasyra — Assistente Clínico <em>Inteligente</em></h3>
         <p class="big">Plataforma completa de avaliação e acompanhamento em fisioterapia e saúde. O fisioterapeuta atende de forma natural (fala, clique, toque) e o sistema <strong>estrutura tudo em dado</strong>: condição detectada, sinais, medidas, escalas, classificação e evolução. Você deixa de digitar planilha — o prontuário digital nasce analítico.</p>
         <p>É o exemplo de que sei <strong>modelar dados de saúde</strong>: conheço o domínio clínico, sei o que separar em campo, tabela e medida, e sei calcular indicadores válidos a partir disso.</p>
@@ -1281,6 +1281,38 @@ footer a{color:var(--accent)}
 
       <div class="chips" style="grid-column:1/-1">
         <span class="chip g">Anamnese inteligente (voz)</span><span class="chip g">BodyMap frontal/posterior</span><span class="chip g">36 escalas + MCID/MDC</span><span class="chip g">CIF automatizada</span><span class="chip g">IA clínica + evidências PEDro</span><span class="chip g">Relatório multidisciplinar</span><span class="chip g">Dashboard global de pacientes</span><span class="chip">Reconhece +20 condições</span><span class="chip">38+ testes com 36 vídeos</span><span class="chip">Goniometria + MRC 12 grupos</span><span class="chip">Red flags por condição</span><span class="chip">Yellow flags psicossociais</span><span class="chip">Exame físico completo</span><span class="chip">Log de evolução por sessão</span><span class="chip">Agenda inteligente</span><span class="chip">Financeiro CREFITO</span><span class="chip">Login profissional</span><span class="chip">PWA instalável (desktop/mobile)</span><span class="chip">Temas claro/escuro</span><span class="chip">i18n pt-BR / English</span><span class="chip p">Supabase opcional (backup em nuvem)</span><span class="chip p">Ponte de transição fisio → Ed. Física</span><span class="chip y">React 19 + Vite</span>
+      </div>
+    </div>
+
+    <div class="spotlight reveal">
+      <div>
+        <img src="./assets/projetos/memorias.svg" alt="Memórias — acervo digital herdável de histórias de vida" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--border);margin-bottom:18px">
+        <span class="flag">★ Em destaque · Acervo de memória</span>
+        <h3>Memórias — Acervo digital <em>herdável</em></h3>
+        <p class="big">Um arquivo digital de histórias reais de vida <strong>sem curtidas, seguidores ou algoritmo</strong>. Quem escreve é a pessoa — e o que ela viveu fica preservado em camadas, com o consentimento de quem aparece na história.</p>
+        <p>A arquitetura separa o <strong>relato original</strong> (que congela em 30 dias) das <strong>notas e complementos</strong> em camadas, e cada pessoa citada recebe um convite com <strong>ciclo de 21 dias</strong> para aprovar, recusar ou pedir ajuste — tudo protegido por Row Level Security no Supabase.</p>
+        <div class="statline">
+          <span><b>30 dias</b> congelamento do texto original</span>
+          <span><b>21 dias</b> ciclo de consentimento</span>
+          <span><b>3</b> níveis de visibilidade</span>
+          <span><b>React/Vite/Tailwind</b> + Supabase</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://kleberherlon.github.io/memorias/" target="_blank" rel="noopener">▶ Testar agora</a>
+          <a class="btn ghost" href="https://github.com/KleberHerlon/memorias" target="_blank" rel="noopener">Ver código</a>
+        </div>
+      </div>
+
+      <div class="pipe">
+        <h4>Como a memória fica em camadas</h4>
+        <div class="step"><span class="ic">📖</span><div class="tx"><h5>1 · Relato original (stories)</h5><p>Texto imutável após 30 dias — a lembrança como foi contada, preservada.</p></div></div>
+        <div class="step"><span class="ic">🧑‍🤝‍🧑</span><div class="tx"><h5>2 · Citações com consentimento</h5><p>Cada pessoa citada recebe convite (21 dias) para aprovar, recusar ou pedir ajuste — nome nunca publicado sem autorização.</p></div></div>
+        <div class="step"><span class="ic">🧩</span><div class="tx"><h5>3 · Camadas e notas (story_layers)</h5><p>Atualizações, versões complementares e novas citações entram como camadas, sem alterar o original.</p></div></div>
+        <div class="step"><span class="ic">🔐</span><div class="tx"><h5>4 · Cofre de legado</h5><p>Visibilidade em 3 níveis — público, família/citados e cofre — com herdeiros de confiança e "passar o bastão".</p></div></div>
+      </div>
+
+      <div class="chips" style="grid-column:1/-1">
+        <span class="chip y">React 19 + Vite</span><span class="chip y">TypeScript</span><span class="chip y">Tailwind</span><span class="chip p">Supabase (Postgres + RLS)</span><span class="chip p">Edge Functions</span><span class="chip g">Sem algoritmo / sem curtidas</span><span class="chip g">Consentimento em 21 dias</span><span class="chip g">Congelamento em 30 dias</span><span class="chip">Arquitetura em camadas</span><span class="chip">Cofre de legado</span>
       </div>
     </div>
 
@@ -1434,19 +1466,6 @@ with open("Dataset.csv", "wt+", newline="") as f:
           <h3>Cumes &amp; Vales — Liquidez 3D</h3>
           <p>Visualizador topográfico 3D de liquidez do WIN/B3, com ondas ABC e telemetria de trades, para ler a estrutura de mercado em relevo.</p>
           <div class="links"><a class="mini solid" href="https://kleberherlon.github.io/cumes-e-vales/" target="_blank" rel="noopener">▶ Testar agora</a><a class="mini" href="https://github.com/KleberHerlon/cumes-e-vales" target="_blank" rel="noopener">Código</a></div>
-        </div>
-      </article>
-
-      <article class="card dash reveal">
-        <div class="thumb">
-          <span class="badge">WEB APP</span>
-          <img src="./assets/projetos/memorias.svg" alt="Memórias — acervo digital herdável de histórias de vida" loading="lazy">
-        </div>
-        <div class="body">
-          <div class="tags"><span class="tag">Web App</span><span class="tag b">React · TS · Supabase</span></div>
-          <h3>Memórias — Acervo de vida</h3>
-          <p>Escreva as histórias da sua vida e deixe um acervo digital herdável para quem importa — sem curtidas, seguidores ou algoritmo. Cite quem viveu cada momento (a pessoa aprova, recusa ou pede ajuste) e guarde seu legado num cofre privado. Experimente: crie uma conta e publique sua primeira memória em segundos.</p>
-          <div class="links"><a class="mini solid" href="https://kleberherlon.github.io/memorias/" target="_blank" rel="noopener">▶ Testar agora</a><a class="mini" href="https://github.com/KleberHerlon/memorias" target="_blank" rel="noopener">Código</a></div>
         </div>
       </article>
 
