@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" font-family="Segoe UI, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#070d12"/>
+      <stop offset="1" stop-color="#0b141c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#bg)"/>
+
+  <!-- contour lines -->
+  <g fill="none" stroke="#2ee6c5" stroke-width="1.5" opacity="0.5">
+    <path d="M0 320 C120 300 200 250 300 240 C420 228 500 260 600 250 C680 242 740 230 800 240"/>
+    <path d="M0 350 C120 330 220 280 320 268 C440 254 520 290 620 278 C700 270 760 258 800 268"/>
+    <path d="M0 380 C120 360 220 310 320 298 C440 284 520 320 620 308 C700 300 760 288 800 298"/>
+    <path d="M0 410 C120 392 220 344 320 330 C440 316 520 350 620 338 C700 330 760 318 800 330"/>
+  </g>
+  <g fill="none" stroke="#4ea8ff" stroke-width="1.5" opacity="0.4">
+    <path d="M0 250 C140 220 240 180 340 170 C460 158 540 190 640 180 C720 172 760 160 800 170"/>
+    <path d="M0 210 C140 182 240 140 340 130 C460 118 540 150 640 140 C720 132 760 120 800 130"/>
+  </g>
+
+  <!-- peaks -->
+  <g fill="#2ee6c5">
+    <polygon points="300,240 330,190 360,240"/>
+    <polygon points="540,250 570,196 600,250"/>
+  </g>
+  <g fill="#4ea8ff">
+    <polygon points="330,190 340,150 350,190"/>
+    <polygon points="570,196 580,152 590,196"/>
+  </g>
+
+  <text x="56" y="70" font-size="30" font-weight="700" fill="#eafaf6">Cumes &amp; Vales</text>
+  <text x="58" y="94" font-size="15" fill="#9db0c6">visualizador topográfico 3D de liquidez · WIN/B3</text>
+
+  <text x="58" y="420" font-size="13" fill="#4ea8ff">ondas ABC · telemetria de trades</text>
+</svg>
