@@ -1316,6 +1316,38 @@ footer a{color:var(--accent)}
       </div>
     </div>
 
+    <div class="spotlight reveal">
+      <div>
+        <img src="./assets/projetos/kafe-dashboard.svg" alt="Kafé Artesanal — Dashboard Financeiro, DRE e Gestão de Vendas" loading="lazy" style="width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:14px;border:1px solid var(--border);margin-bottom:18px">
+        <span class="flag">★ Em destaque · BI Financeiro &amp; Gestão Operacional</span>
+        <h3>Kafé Artesanal — Dashboard Financeiro &amp; <em>Gestão de Vendas</em></h3>
+        <p class="big">Sistema analítico e operacional construído para um produtor real de café artesanal (Heliodora-MG → Feiras de SJC): cada pedido no Pix ou venda presencial na barraca alimenta em tempo real um <strong>Dashboard Financeiro com DRE simplificada</strong>, controle de custos e margem líquida.</p>
+        <p>O painel cruza <strong>Receita Confirmada (Pix)</strong> com lançamentos categorizados de <strong>custos e insumos</strong> (café, embalagens kraft, adesivos/rótulos, coadores, estrutura de feira e logística), calculando automaticamente <strong>Lucro Líquido, Margem (%), Ticket Médio, Ranking por Produto e Performance por Canal</strong> — com autenticação administrativa e Row Level Security no PostgreSQL (Supabase) + Worker Cron Keep-Alive na Cloudflare.</p>
+        <div class="statline">
+          <span><b>DRE</b> Receita × Custos × Lucro Líquido</span>
+          <span><b>7 categorias</b> de centro de custos</span>
+          <span><b>CSV</b> exportação de vendas e despesas</span>
+          <span><b>Supabase RLS</b> + Cloudflare Workers</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn primary" href="https://kafe-artesanal.relatos.workers.dev/" target="_blank" rel="noopener">▶ Abrir projeto ao vivo</a>
+          <a class="btn ghost" href="https://github.com/KleberHerlon/kafe-artesanal" target="_blank" rel="noopener">Ver código</a>
+        </div>
+      </div>
+
+      <div class="pipe">
+        <h4>Como o dado financeiro nasce e vira decisão</h4>
+        <div class="step"><span class="ic">💳</span><div class="tx"><h5>1 · Captura no Checkout Pix / Barraca</h5><p>Pedidos do site (com BR Code Pix EMVCo + CRC16) e vendas presenciais gravados direto em <code>kafe_orders</code> com canal e status.</p></div></div>
+        <div class="step"><span class="ic">🧾</span><div class="tx"><h5>2 · Centro de Custos &amp; Insumos</h5><p>Registro rápido de gastos em <code>kafe_expenses</code> (café, embalagens, adesivos, coadores, feira, transporte) com peso percentual automático.</p></div></div>
+        <div class="step"><span class="ic">📊</span><div class="tx"><h5>3 · DRE, Margem &amp; Mix de Produtos</h5><p>KPIs instantâneos de receita confirmada vs. pendente, lucro líquido real, margem percentual, ticket médio e ranking por peso/SKU.</p></div></div>
+        <div class="step"><span class="ic">🛡️</span><div class="tx"><h5>4 · Nuvem Segura (RLS + Keep-Alive)</h5><p>Auth com <code>app_metadata.role = 'admin'</code>, policies restritivas no Supabase, Storage de fotos e Cron Worker na Cloudflare mantendo o banco ativo.</p></div></div>
+      </div>
+
+      <div class="chips" style="grid-column:1/-1">
+        <span class="chip g">Dashboard Financeiro &amp; DRE</span><span class="chip g">Lucro Líquido &amp; Margem (%)</span><span class="chip g">Centro de Custos (Embalagens/Adesivos/Café)</span><span class="chip g">Exportação CSV (Vendas &amp; Custos)</span><span class="chip p">Supabase (Postgres + RLS + Storage)</span><span class="chip p">Cloudflare Workers + Cron Keep-Alive</span><span class="chip">Pix BR Code Nativo (EMVCo/CRC16)</span><span class="chip">CRUD de Produtos &amp; Upload</span><span class="chip">Gerador de Rótulos PNG/SVG</span><span class="chip y">React + TypeScript + Tailwind</span>
+      </div>
+    </div>
+
     <div class="grid g3">
         <div class="tags"><span class="tag">Automação</span><span class="tag b">MQL5 · MT5</span></div>
         <h3>Automação no Mercado Financeiro</h3>
