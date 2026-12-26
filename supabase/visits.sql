@@ -54,7 +54,7 @@ security definer
 set search_path = public
 as $$
   select * from public.visits
-  where p_key = '565a62ba030e065554c09f7763051606'
+  where p_key = 'TROQUE_POR_UMA_CHAVE_FORTE'
   order by ts desc
   limit least(coalesce(p_limit, 200), 500);
 $$;

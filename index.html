@@ -24,7 +24,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="./assets/css/styles.css">
-  <script src="./visitas-config.js?v=2"></script>
 
   <script type="application/ld+json">
   {
@@ -56,12 +55,7 @@
   <header class="site-nav">
     <div class="nav-in">
       <a class="brand" href="#topo" aria-label="Kleber Carboni — início">
-        <svg class="brand-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-          <circle cx="22" cy="22" r="20" stroke="#9E824C" stroke-width="1"/>
-          <path d="M13 13v18M22 13l-9 9 9 9" stroke="#113B2B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M32 16.5a7.5 7.5 0 1 0 0 11" stroke="#113B2B" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="32" cy="22" r="1.4" fill="#9E824C"/>
-        </svg>
+        <span class="brand-monogram" aria-hidden="true">KC</span>
         <span class="brand-text">
           <span class="brand-name">Kleber Carboni</span>
           <span class="brand-sub">Dados · Saúde</span>
@@ -89,75 +83,12 @@
   <section class="hero" id="topo">
     <div class="scientific-grid" aria-hidden="true"></div>
 
-    <!-- Arte editorial sutil esquerda: coluna vertebral em traço fino + conexões sinápticas -->
-    <svg class="hero-art-left" viewBox="0 0 240 560" fill="none" aria-hidden="true">
-      <g stroke="#9E824C" stroke-width="1.15" stroke-linecap="round" stroke-linejoin="round">
-        <!-- Eixo vertebral estilizado -->
-        <path d="M96 36 C78 96, 118 164, 98 232 C76 306, 120 374, 96 446 C86 476, 82 508, 86 534"/>
-        <!-- Vértebras minimalistas -->
-        <ellipse cx="94" cy="56" rx="18" ry="7"/>
-        <ellipse cx="92" cy="82" rx="20" ry="7.5"/>
-        <ellipse cx="94" cy="109" rx="21" ry="8"/>
-        <ellipse cx="99" cy="136" rx="22" ry="8"/>
-        <ellipse cx="104" cy="164" rx="23" ry="8.5"/>
-        <ellipse cx="105" cy="193" rx="24" ry="8.5"/>
-        <ellipse cx="101" cy="222" rx="25" ry="9"/>
-        <ellipse cx="95" cy="252" rx="25" ry="9"/>
-        <ellipse cx="92" cy="283" rx="26" ry="9.5"/>
-        <ellipse cx="94" cy="314" rx="27" ry="9.5"/>
-        <ellipse cx="100" cy="346" rx="27" ry="10"/>
-        <ellipse cx="104" cy="378" rx="26" ry="10"/>
-        <ellipse cx="102" cy="410" rx="24" ry="9"/>
-        <ellipse cx="96" cy="442" rx="20" ry="8"/>
-        <!-- Processos laterais sutis -->
-        <path d="M72 136 L52 128 M121 136 L142 128 M75 222 L48 214 M126 222 L152 214 M66 314 L42 308 M121 314 L148 308"/>
-      </g>
-      <!-- Rede sináptica / científica minimalista -->
-      <g stroke="#3E6354" stroke-width="0.9" opacity="0.7">
-        <path d="M132 104 L178 82 L206 118 L174 156 L132 142"/>
-        <path d="M178 82 L220 56 M206 118 L234 114 M174 156 L192 198"/>
-        <path d="M40 392 L78 410 L54 452 L24 434 Z"/>
-        <path d="M126 392 L176 416 L158 468 L112 454"/>
-      </g>
-      <g fill="#9E824C">
-        <circle cx="178" cy="82" r="2.6"/>
-        <circle cx="206" cy="118" r="2.2"/>
-        <circle cx="174" cy="156" r="2.4"/>
-        <circle cx="176" cy="416" r="2.2"/>
-        <circle cx="158" cy="468" r="2.4"/>
-        <circle cx="54" cy="452" r="2"/>
-      </g>
-    </svg>
-
-    <!-- Arte editorial sutil direita: contorno minimalista de cérebro + malha neural -->
-    <svg class="hero-art-right" viewBox="0 0 280 360" fill="none" aria-hidden="true">
-      <g stroke="#3E6354" stroke-width="1.05" stroke-linecap="round" stroke-linejoin="round" opacity="0.75">
-        <path d="M148 76 C120 62, 82 72, 68 102 C50 112, 46 144, 62 166 C56 196, 78 224, 110 226 C122 246, 152 252, 174 238 C202 242, 228 220, 226 190 C244 172, 240 134, 218 118 C214 86, 180 68, 148 76 Z"/>
-        <path d="M144 76 C140 108, 152 136, 146 172 C142 198, 152 222, 166 238"/>
-        <path d="M90 116 C108 112, 122 126, 118 144 C114 162, 92 166, 86 150"/>
-        <path d="M188 118 C172 118, 164 134, 172 150 C180 166, 204 160, 206 142"/>
-        <path d="M94 186 C108 180, 126 188, 124 206"/>
-        <path d="M196 184 C180 182, 170 198, 178 214"/>
-      </g>
-      <g stroke="#9E824C" stroke-width="0.9" opacity="0.8">
-        <circle cx="96" cy="138" r="3"/>
-        <circle cx="146" cy="152" r="3"/>
-        <circle cx="192" cy="138" r="3"/>
-        <circle cx="118" cy="204" r="2.5"/>
-        <circle cx="178" cy="204" r="2.5"/>
-        <path d="M96 138 L146 152 L192 138 M146 152 L118 204 M146 152 L178 204 M146 152 L148 76"/>
-      </g>
-      <g stroke="#9E824C" stroke-width="0.8" stroke-dasharray="3 5" opacity="0.6">
-        <circle cx="146" cy="154" r="118"/>
-      </g>
-    </svg>
-
     <div class="wrap">
       <div class="hero-grid">
         <div class="hero-copy">
-          <p class="eyebrow">Analista de Dados · Fisioterapeuta · Brasil (Remoto)</p>
+          <p class="eyebrow"><span class="gold-dot" aria-hidden="true"></span> Analista de Dados · Fisioterapeuta · Brasil (Remoto)</p>
           <h1 class="hero-title">Kleber Carboni</h1>
-          <p class="hero-subtitle">Dados, ciência clínica e produto real</p>
+          <p class="hero-subtitle">Dados, ciência clínica e produto em produção</p>
 
           <p class="hero-pt">Analista de dados e fisioterapeuta — SQL, Power BI, Python e modelagem de domínio em saúde.</p>
           <p class="hero-en" lang="en">"Data analyst and physiotherapist building SASYRA, a clinical assessment and follow-up system for physiotherapists, combining SQL, Power BI, Python and health-domain modelling."</p>
@@ -175,70 +106,32 @@
           </div>
         </div>
 
-        <!-- Área dedicada ao retrato com fallback editorial limpo -->
-        <div class="portrait-stage">
-          <div class="portrait-ring">
-            <div class="portrait-blob" aria-hidden="true"></div>
-            <div class="portrait-frame has-fallback">
+        <aside class="portrait-col" aria-label="Retrato profissional">
+          <figure class="portrait-figure">
+            <div class="portrait-frame has-photo">
               <img
                 id="portraitImg"
                 class="portrait-img"
                 src="./assets/kleber-portrait.jpg"
-                alt="Retrato de Kleber Carboni"
-                width="390"
-                height="473"
+                alt="Retrato profissional de Kleber Carboni"
+                width="340"
+                height="425"
                 loading="eager"
                 decoding="async"
               >
-              <div class="portrait-fallback" role="img" aria-label="Monograma KC — espaço reservado para retrato de Kleber Carboni">
-                <svg viewBox="0 0 180 180" fill="none" aria-hidden="true">
-                  <circle cx="90" cy="90" r="78" stroke="#9E824C" stroke-width="0.9" stroke-dasharray="4 5"/>
-                  <circle cx="90" cy="90" r="62" stroke="#3E6354" stroke-width="0.8" opacity="0.5"/>
-                  <!-- Traço sutil cérebro + coluna dentro do fallback -->
-                  <path d="M90 30 V148" stroke="#9E824C" stroke-width="1" opacity="0.65"/>
-                  <ellipse cx="90" cy="116" rx="14" ry="4.5" stroke="#9E824C" stroke-width="0.9" opacity="0.65"/>
-                  <ellipse cx="90" cy="129" rx="12" ry="4" stroke="#9E824C" stroke-width="0.9" opacity="0.65"/>
-                  <ellipse cx="90" cy="141" rx="9" ry="3.2" stroke="#9E824C" stroke-width="0.9" opacity="0.65"/>
-                  <path d="M62 66 C56 50, 72 38, 86 44 C100 34, 122 44, 118 62 C126 76, 112 94, 96 92 C82 98, 60 88, 62 66 Z" stroke="#3E6354" stroke-width="1" opacity="0.55"/>
-                  <circle cx="76" cy="64" r="2.2" fill="#9E824C"/>
-                  <circle cx="104" cy="60" r="2.2" fill="#9E824C"/>
-                  <circle cx="90" cy="78" r="2.2" fill="#113B2B"/>
-                  <path d="M76 64 L90 78 L104 60" stroke="#9E824C" stroke-width="0.85" opacity="0.7"/>
-                </svg>
+              <div class="portrait-fallback" role="img" aria-label="Monograma KC">
                 <span class="portrait-fallback-monogram">KC</span>
-                <span class="portrait-fallback-label">Retrato · Kleber Carboni</span>
-                <span class="portrait-fallback-hint">Fallback editorial ativo até a imagem ser salva em <code>assets/kleber-portrait.jpg</code>.</span>
+                <span class="portrait-fallback-label">Kleber Carboni</span>
               </div>
             </div>
-
-            <div class="floating-badge floating-badge--data" aria-hidden="true">
-              <span class="fb-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/>
-                </svg>
-              </span>
-              <div>
-                <div class="fb-title">Dados &amp; BI</div>
-                <div class="fb-sub">SQL · Power BI · Python</div>
-              </div>
-            </div>
-
-            <div class="floating-badge floating-badge--clinic" aria-hidden="true">
-              <span class="fb-icon">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M22 12h-4l-3 7-4-14-3 7H2"/>
-                </svg>
-              </span>
-              <div>
-                <div class="fb-title">Prática Clínica</div>
-                <div class="fb-sub">Modelagem em saúde</div>
-              </div>
-            </div>
-          </div>
-        </div>
+            <figcaption class="portrait-caption">
+              <span class="gold-dot" aria-hidden="true"></span>
+              <span>Kleber Carboni · Dados &amp; Fisioterapia</span>
+            </figcaption>
+          </figure>
+        </aside>
       </div>
 
-      <!-- Faixa de fatos reais -->
       <div class="facts-strip" role="list" aria-label="Destaques objetivos">
         <div class="fact-item" role="listitem">
           <div class="fact-num">Dez 2026</div>
@@ -287,169 +180,286 @@
             <span class="sec-eyebrow">Projeto Principal · Produto Pronto em Produção</span>
             <h2 class="sec-title">SASYRA: <em>avaliação clínica estruturada</em></h2>
           </div>
-          <p class="sec-lead">Produto concluído e pronto para uso clínico desde dezembro de 2026 em <a href="https://sasyra.com.br" target="_blank" rel="noopener" style="color:var(--green);font-weight:600;">sasyra.com.br</a> — em melhoria constante com a inclusão de novos módulos e recursos.</p>
+          <p class="sec-lead">Produto concluído e pronto para uso clínico desde dezembro de 2026 em <a href="https://sasyra.com.br" target="_blank" rel="noopener">sasyra.com.br</a> — em melhoria constante com a inclusão de novos módulos e recursos.</p>
         </div>
 
-        <article class="sasyra-shell">
-          <div class="sasyra-top">
-            <div>
-              <span class="flag-pill"><span class="flag-dot" aria-hidden="true"></span> Pronto para uso · Lançado em dezembro de 2026</span>
-              <h3 class="sasyra-wordmark">SASYRA<span>.</span></h3>
-              <p class="sasyra-kicker">Avaliação padronizada &amp; evolução do paciente</p>
-
-              <p class="sasyra-desc">Produto concluído e pronto para utilizar no consultório, criado para agilizar e guiar a prática clínica com avaliações padronizadas e acompanhamento objetivo da evolução do paciente. Voltado ao <strong>fisioterapeuta autônomo</strong> e à <strong>clínica de reabilitação</strong>, segue em <strong>melhoria constante</strong> com a inclusão de novos módulos e recursos.</p>
-              <p class="sasyra-scope-note"><strong>Escopo claro:</strong> não é software de gestão genérica nem biblioteca de exercícios. O foco é o raciocínio clínico estruturado — da coleta inicial ao delta entre sessões e ao relatório final.</p>
-
-              <div class="sasyra-actions">
-                <a class="btn btn-primary" href="https://sasyra.com.br" target="_blank" rel="noopener">Acessar sasyra.com.br <span aria-hidden="true">↗</span></a>
-                <a class="btn btn-secondary" href="#contato">Falar sobre a SASYRA</a>
-              </div>
-            </div>
-
-            <!-- Visão editorial do fluxo real da SASYRA (sem métricas inventadas de clientes/faturamento) -->
-            <div class="sasyra-preview" aria-label="Resumo estrutural do fluxo clínico da SASYRA">
-              <div class="sp-chrome" aria-hidden="true">
-                <i></i><i></i><i></i>
-                <span class="sp-url">sasyra.com.br</span>
-              </div>
-              <div class="sp-body">
-                <div class="sp-sidebar" aria-hidden="true">
-                  <div class="sp-brand">SASYRA</div>
-                  <ul class="sp-nav">
-                    <li class="is-active">Avaliação (~5 min)</li>
-                    <li>Mapa de dor</li>
-                    <li>Testes &amp; escalas</li>
-                    <li>CIF / OMS</li>
-                    <li>Evolução por sessão</li>
-                    <li>Relatório clínico</li>
-                  </ul>
-                  <div class="sp-side-foot">Staging &amp; Produção<br>separados</div>
-                </div>
-                <div class="sp-main">
-                  <div class="sp-head">
-                    <strong>Arquitetura Clínica</strong>
-                    <span>Fluxo real</span>
-                  </div>
-
-                  <div class="sp-kpi-row">
-                    <div class="sp-kpi">
-                      <small>Avaliação</small>
-                      <b>~5 min</b>
-                    </div>
-                    <div class="sp-kpi">
-                      <small>Testes / vídeos</small>
-                      <b>81 / 42</b>
-                    </div>
-                    <div class="sp-kpi">
-                      <small>Escalas</small>
-                      <b>116</b>
-                    </div>
-                  </div>
-
-                  <div class="sp-modules">
-                    <div>
-                      <div class="sp-mod-title">Módulos clínicos</div>
-                      <ul class="sp-mod-list">
-                        <li><span>Ortopedia</span><span class="sp-badge on">Ativo</span></li>
-                        <li><span>Neurofuncional</span><span class="sp-badge on">Ativo</span></li>
-                        <li><span>Cardiorrespiratória</span><span class="sp-badge on">Ativo</span></li>
-                        <li><span>+4 módulos</span><span class="sp-badge dev">Em expansão</span></li>
-                      </ul>
-                    </div>
-                    <div class="sp-bodymap" aria-hidden="true">
-                      <svg viewBox="0 0 110 120" fill="none">
-                        <!-- Silhueta frontal minimalista -->
-                        <g stroke="#3E6354" stroke-width="1.2" opacity="0.85">
-                          <circle cx="32" cy="20" r="8"/>
-                          <path d="M22 33 h20 l4 30 l-6 1 l-3 -18 v52 h-5 v-28 h-2 v28 h-5 v-52 l-3 18 l-6 -1 z" stroke-linejoin="round"/>
-                        </g>
-                        <!-- Silhueta posterior minimalista -->
-                        <g stroke="#3E6354" stroke-width="1.2" opacity="0.7">
-                          <circle cx="78" cy="20" r="8"/>
-                          <path d="M68 33 h20 l4 30 l-6 1 l-3 -18 v52 h-5 v-28 h-2 v28 h-5 v-52 l-3 18 l-6 -1 z" stroke-linejoin="round"/>
-                          <path d="M78 33 v30" stroke-dasharray="2 2"/>
-                        </g>
-                        <!-- Pontos clicáveis de dor -->
-                        <circle cx="28" cy="46" r="3" fill="#9E824C"/>
-                        <circle cx="78" cy="54" r="3.2" fill="#113B2B"/>
-                        <circle cx="73" cy="82" r="2.6" fill="#9E824C"/>
-                      </svg>
-                      <span>Frente / Costas</span>
-                    </div>
-                  </div>
-
-                  <div class="sp-flow">
-                    <span class="sp-pill">Comando de voz</span>
-                    <span class="sp-pill">Modo Express</span>
-                    <span class="sp-pill">CIF automática</span>
-                    <span class="sp-pill">Delta entre sessões</span>
-                  </div>
-                </div>
-              </div>
-            </div>
+        <article class="sasyra-intro">
+          <div>
+            <span class="flag-pill"><span class="gold-dot" aria-hidden="true"></span> Pronto para uso · Lançado em dezembro de 2026</span>
+            <h3 class="sasyra-wordmark">SASYRA<span>.</span></h3>
+            <p class="sasyra-desc">Produto concluído e pronto para utilizar no consultório, criado para agilizar e guiar a prática clínica com avaliações padronizadas e acompanhamento objetivo da evolução do paciente. Voltado ao <strong>fisioterapeuta autônomo</strong> e à <strong>clínica de reabilitação</strong>, segue em <strong>melhoria constante</strong> com a inclusão de novos módulos e recursos.</p>
+            <p class="sasyra-scope-note"><strong>Escopo claro:</strong> não é software de gestão genérica nem biblioteca de exercícios. O foco é o raciocínio clínico estruturado — da avaliação guiada à evolução por sessão e ao relatório final.</p>
           </div>
 
-          <div class="sasyra-details">
-            <div class="sd-block">
-              <p class="sd-kicker">01 · Coleta &amp; Conteúdo Clínico</p>
-              <h3>Rápido no consultório, rigoroso no dado</h3>
-              <ul class="sd-list">
-                <li><strong>3 módulos ativos prontos para uso:</strong> Ortopedia, Neurofuncional e Cardiorrespiratória — em melhoria constante, com <strong>4 novos módulos e recursos em expansão</strong>.</li>
-                <li><strong>Avaliação guiada em ~5 minutos</strong>, mapa de dor frente/costas por clique, comando de voz e modo Express.</li>
-                <li><strong>81 testes e manobras</strong> (<strong>42 com vídeo demonstrativo</strong>) e <strong>116 escalas e questionários acessíveis</strong>.</li>
-                <li><strong>Classificação CIF/OMS automática</strong> com qualificadores e apoio de evidências em <strong>PubMed, PEDro e Cochrane</strong>.</li>
-              </ul>
-            </div>
-
-            <div class="sd-block">
-              <p class="sd-kicker">02 · Evolução &amp; Entrega Clínica</p>
-              <h3>Acompanhamento longitudinal legível</h3>
-              <ul class="sd-list">
-                <li><strong>Evolução guiada por sessão:</strong> registro estruturado de dose, dor, adesão, histórico e <strong>delta entre sessões</strong>.</li>
-                <li><strong>Relatório clínico limpo</strong> pronto para compartilhamento com o paciente e com o médico assistente.</li>
-                <li>Foco em transformar cada atendimento em histórico consistente, comparável e auditável.</li>
-              </ul>
-            </div>
-
-            <div class="sd-block">
-              <p class="sd-kicker">03 · Assinatura &amp; Trial</p>
-              <h3>Modelo simples e recorrente</h3>
-              <ul class="sd-list">
-                <li><strong>Trial sem cartão:</strong> 7 dias ou 5 avaliações com IA para testar no fluxo real.</li>
-                <li><strong>Cobrança recorrente</strong> com três faixas publicadas:</li>
-              </ul>
-              <div class="plans-grid" aria-label="Planos da SASYRA">
-                <div class="plan-chip">
-                  <div class="plan-name">Essencial</div>
-                  <div class="plan-price">R$ 69,90<small>/mês</small></div>
-                </div>
-                <div class="plan-chip featured">
-                  <div class="plan-name">Combo</div>
-                  <div class="plan-price">R$ 119,90<small>/mês</small></div>
-                </div>
-                <div class="plan-chip">
-                  <div class="plan-name">All Access</div>
-                  <div class="plan-price">R$ 149,90<small>/mês</small></div>
-                </div>
+          <div class="sasyra-intro-side">
+            <div class="sasyra-mini-stats" aria-label="Números reais da plataforma">
+              <div class="sms-item">
+                <b>3</b>
+                <span>módulos ativos (+4 em expansão)</span>
+              </div>
+              <div class="sms-item">
+                <b>~5 min</b>
+                <span>avaliação guiada</span>
+              </div>
+              <div class="sms-item">
+                <b>81</b>
+                <span>testes e manobras (42 com vídeo)</span>
+              </div>
+              <div class="sms-item">
+                <b>116</b>
+                <span>escalas e questionários</span>
               </div>
             </div>
 
-            <div class="sd-block">
-              <p class="sd-kicker">04 · Operação &amp; Regra Jurídica</p>
-              <h3>Ambientes separados e proteção ao prontuário</h3>
-              <ul class="sd-list">
-                <li><strong>Staging e produção separados</strong> para validar mudanças antes de chegar ao usuário clínico.</li>
-                <li><strong>Validação logada como fisioterapeuta</strong> no próprio fluxo real de avaliação e evolução.</li>
-                <li><strong>Regra jurídica de continuidade:</strong> após cancelamento ou fim do trial, o acesso permanece em modo <strong>somente leitura com exportação completa dos prontuários</strong>.</li>
-              </ul>
-            </div>
-
-            <div class="sasyra-role">
-              <span class="sasyra-role-label">Papel real &amp; transparência</span>
-              <p>Atuo diretamente em <strong>direção de produto, domínio clínico, modelagem de dados, validação, priorização e lançamento</strong>, usando IA como ferramenta de construção. Sem inflar equipe, número de assinantes, faturamento, formação ou fluência.</p>
+            <div class="sasyra-actions">
+              <a class="btn btn-primary" href="https://sasyra.com.br" target="_blank" rel="noopener">Acessar sasyra.com.br <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-secondary" href="#contato">Falar sobre o projeto</a>
             </div>
           </div>
         </article>
+
+        <p class="mockup-caption">
+          <span class="gold-dot" aria-hidden="true"></span>
+          <span>Representação limpa das 4 telas principais do fluxo clínico com os números reais da SASYRA (sem dados de pacientes, usuários ou faturamento).</span>
+        </p>
+
+        <!-- Sequência de 4 telas limpas, grandes e legíveis -->
+        <div class="sasyra-screens">
+
+          <!-- Tela 01: Dashboard & Módulos -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">01 · Dashboard &amp; Módulos</span>
+              <span class="screen-url">sasyra.com.br</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Visão dos módulos clínicos</h3>
+                <span>Pronto para uso</span>
+              </div>
+
+              <div class="ui-grid-4">
+                <div class="ui-metric">
+                  <b>81</b>
+                  <small>testes e manobras (42 com vídeo demonstrativo)</small>
+                </div>
+                <div class="ui-metric">
+                  <b>116</b>
+                  <small>escalas e questionários acessíveis</small>
+                </div>
+                <div class="ui-metric">
+                  <b>3 ativos</b>
+                  <small>módulos clínicos prontos no consultório</small>
+                </div>
+                <div class="ui-metric">
+                  <b>~5 min</b>
+                  <small>duração alvo da avaliação guiada</small>
+                </div>
+              </div>
+
+              <div>
+                <div class="ui-label">Especialidades clínicas</div>
+                <div class="ui-mod-grid">
+                  <div class="ui-mod"><span>Ortopedia</span><span class="ui-badge ui-badge--on">Ativo</span></div>
+                  <div class="ui-mod"><span>Neurofuncional</span><span class="ui-badge ui-badge--on">Ativo</span></div>
+                  <div class="ui-mod"><span>Cardiorrespiratória</span><span class="ui-badge ui-badge--on">Ativo</span></div>
+                  <div class="ui-mod"><span>+4 módulos</span><span class="ui-badge ui-badge--next">Em expansão</span></div>
+                </div>
+              </div>
+
+              <div class="ui-pill-row">
+                <span class="ui-pill">Avaliação guiada</span>
+                <span class="ui-pill">Modo Express</span>
+                <span class="ui-pill">Evolução por sessão</span>
+                <span class="ui-pill">Relatório clínico</span>
+              </div>
+            </div>
+            <div class="screen-foot">Acesso direto aos 3 módulos ativos e ao fluxo completo de avaliação, evolução e relatório.</div>
+          </article>
+
+          <!-- Tela 02: Avaliação Guiada & Mapa de Dor -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">02 · Avaliação Guiada &amp; Mapa de Dor</span>
+              <span class="screen-url">~5 minutos</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Coleta padronizada</h3>
+                <span>Voz · Clique · Express</span>
+              </div>
+
+              <div class="ui-stepper" aria-label="Etapas da avaliação guiada">
+                <span class="ui-step-chip is-done">1. Queixa</span>
+                <span class="ui-step-chip is-current">2. Mapa de dor</span>
+                <span class="ui-step-chip">3. Exame</span>
+                <span class="ui-step-chip">4. Testes</span>
+                <span class="ui-step-chip">5. Escalas</span>
+                <span class="ui-step-chip">6. CIF</span>
+              </div>
+
+              <div class="ui-map-panel">
+                <div class="ui-map-tabs">
+                  <span class="ui-label" style="margin-bottom:0;">Mapa de dor por clique</span>
+                  <div class="ui-tab-pair" aria-hidden="true">
+                    <span>Frente</span>
+                    <span class="on">Costas</span>
+                  </div>
+                </div>
+                <div class="ui-regions" aria-label="Exemplos de regiões selecionáveis">
+                  <span class="ui-region">Cervical</span>
+                  <span class="ui-region">Torácica</span>
+                  <span class="ui-region is-selected">Lombar</span>
+                  <span class="ui-region">Ombro D/E</span>
+                  <span class="ui-region is-selected">Glúteos</span>
+                  <span class="ui-region">Joelho D/E</span>
+                </div>
+              </div>
+
+              <div class="ui-row-list">
+                <div class="ui-row-item"><span>Biblioteca de testes e manobras</span><em>81 itens · 42 vídeos</em></div>
+                <div class="ui-row-item"><span>Escalas e questionários</span><em>116 disponíveis</em></div>
+                <div class="ui-row-item"><span>Entrada alternativa</span><em>Comando de voz · Express</em></div>
+              </div>
+            </div>
+            <div class="screen-foot">Registro rápido por clique (frente e costas), comando de voz ou modo Express, sem travar a consulta.</div>
+          </article>
+
+          <!-- Tela 03: Evolução Guiada por Sessão -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">03 · Evolução Guiada</span>
+              <span class="screen-url">Por sessão</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Registro longitudinal</h3>
+                <span>Delta entre sessões</span>
+              </div>
+
+              <div class="ui-field-grid">
+                <div class="ui-field">
+                  <small>Dose</small>
+                  <strong>Conduta, carga e volume</strong>
+                </div>
+                <div class="ui-field">
+                  <small>Dor</small>
+                  <strong>EVA / resposta clínica</strong>
+                </div>
+                <div class="ui-field">
+                  <small>Adesão</small>
+                  <strong>Continuidade do plano</strong>
+                </div>
+                <div class="ui-field">
+                  <small>Escala da sessão</small>
+                  <strong>Reavaliação estruturada</strong>
+                </div>
+              </div>
+
+              <div class="ui-delta-box">
+                <div class="ui-label" style="color:var(--green);margin-bottom:0;">Comparativo estrutural entre sessões</div>
+                <div class="ui-delta-flow">
+                  <div class="ui-delta-node">Avaliação<br>baseline</div>
+                  <span class="ui-delta-arrow" aria-hidden="true">→</span>
+                  <div class="ui-delta-node">Histórico<br>de sessões</div>
+                  <span class="ui-delta-arrow" aria-hidden="true">→</span>
+                  <div class="ui-delta-node">Delta<br>objetivo</div>
+                </div>
+              </div>
+
+              <div class="ui-pill-row">
+                <span class="ui-pill">Histórico ordenado</span>
+                <span class="ui-pill">Meta da próxima sessão</span>
+                <span class="ui-pill">Sem planilhas soltas</span>
+              </div>
+            </div>
+            <div class="screen-foot">Cada atendimento alimenta um histórico comparável de dose, dor, adesão e variação entre sessões.</div>
+          </article>
+
+          <!-- Tela 04: Relatório Clínico Limpo -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">04 · Relatório Clínico Limpo</span>
+              <span class="screen-url">Paciente &amp; médico</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Documento pronto para entrega</h3>
+                <span>Leitura clara</span>
+              </div>
+
+              <div class="ui-report-sheet">
+                <div class="ui-report-top">
+                  <b>SASYRA</b>
+                  <span>Relatório clínico</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Resumo da avaliação</strong>
+                  <span>Queixa, dor e exame físico</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Testes &amp; escalas</strong>
+                  <span>Resultados estruturados</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Classificação CIF/OMS</strong>
+                  <span>Códigos e qualificadores automáticos</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Evolução por sessão</strong>
+                  <span>Histórico, adesão e delta</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Apoio de evidências</strong>
+                  <span>PubMed · PEDro · Cochrane</span>
+                </div>
+              </div>
+
+              <div class="ui-pill-row">
+                <span class="ui-pill">Exportação completa</span>
+                <span class="ui-pill">Linguagem objetiva</span>
+                <span class="ui-pill">Pronto para compartilhar</span>
+              </div>
+            </div>
+            <div class="screen-foot">Relatório organizado e legível para compartilhar com o paciente e com o médico assistente.</div>
+          </article>
+
+        </div>
+
+        <!-- Resumo comercial, jurídico e papel real -->
+        <div class="sasyra-summary">
+          <div class="ss-col">
+            <p class="ss-kicker">Trial &amp; Assinatura</p>
+            <h3>Planos recorrentes transparentes</h3>
+            <p><strong>Trial sem cartão:</strong> 7 dias ou 5 avaliações com IA para conhecer o fluxo clínico real.</p>
+            <div class="plans-inline" aria-label="Planos mensais da SASYRA">
+              <div class="plan-chip">
+                <div class="plan-name">Essencial</div>
+                <div class="plan-price">R$ 69,90<small>/mês</small></div>
+              </div>
+              <div class="plan-chip featured">
+                <div class="plan-name">Combo</div>
+                <div class="plan-price">R$ 119,90<small>/mês</small></div>
+              </div>
+              <div class="plan-chip">
+                <div class="plan-name">All Access</div>
+                <div class="plan-price">R$ 149,90<small>/mês</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ss-col">
+            <p class="ss-kicker">Continuidade &amp; Prontuário</p>
+            <h3>Respeito aos registros clínicos</h3>
+            <p>Por regra jurídica do produto, após cancelamento ou fim do trial o acesso permanece em modo <strong>somente leitura com exportação completa dos prontuários</strong>. O profissional mantém posse integral do histórico.</p>
+          </div>
+
+          <div class="ss-col">
+            <p class="ss-kicker">Papel Real</p>
+            <h3>Direção, domínio e lançamento</h3>
+            <p>Atuação direta em <strong>direção de produto, domínio clínico, modelagem de dados, validação, priorização e lançamento</strong>, usando IA como ferramenta de construção. Sem inventar equipe grande, usuários pagantes, faturamento, formação extra ou fluência.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -466,12 +476,8 @@
 
         <div class="tech-grid">
           <article class="pillar-card">
-            <span class="pillar-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/>
-              </svg>
-            </span>
-            <h3>SQL &amp; Ecossistema de Dados</h3>
+            <span class="pillar-num"><span class="gold-dot" aria-hidden="true"></span> 01 · SQL &amp; Bancos</span>
+            <h3>Ecossistema de Dados</h3>
             <p>Extração, modelagem, views analíticas e pipelines SAP integrando múltiplas fontes corporativas e bancos relacionais.</p>
             <div class="chip-row">
               <span class="chip">SAP HANA</span>
@@ -483,12 +489,8 @@
           </article>
 
           <article class="pillar-card">
-            <span class="pillar-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="5" width="3" height="13"/>
-              </svg>
-            </span>
-            <h3>BI, KPIs &amp; Visualização</h3>
+            <span class="pillar-num"><span class="gold-dot" aria-hidden="true"></span> 02 · BI &amp; KPIs</span>
+            <h3>Visualização &amp; Decisão</h3>
             <p>Dashboards operacionais e indicadores estratégicos focados em prazos, qualidade, suprimentos, carteiras e dimensionamento.</p>
             <div class="chip-row">
               <span class="chip">Power BI</span>
@@ -499,12 +501,8 @@
           </article>
 
           <article class="pillar-card">
-            <span class="pillar-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 18l6-6-6-6"/><path d="M8 6l-6 6 6 6"/>
-              </svg>
-            </span>
-            <h3>Automação &amp; Análise</h3>
+            <span class="pillar-num"><span class="gold-dot" aria-hidden="true"></span> 03 · Automação</span>
+            <h3>Python &amp; Pipelines</h3>
             <p>Scripts ETL, sanitização, cálculo de métricas e rotinas automatizadas para reduzir retrabalho manual e garantir consistência D-1.</p>
             <div class="chip-row">
               <span class="chip">Python</span>
@@ -557,7 +555,7 @@
 
         <p class="subsection-label">Dashboards Power BI (demonstrações interativas)</p>
         <div class="editorial-note">
-          <span aria-hidden="true" style="font-size:1.1rem;line-height:1.2;">◇</span>
+          <span class="gold-dot" aria-hidden="true"></span>
           <div><strong>Dados fictícios e anonimizados (LGPD):</strong> os painéis abaixo preservam apenas a estrutura, a lógica de negócio e os modelos de dados. Números, nomes, identificadores e empresas foram simulados. Clique nas imagens para ampliar.</div>
         </div>
 
@@ -704,16 +702,7 @@
           </article>
 
           <article class="proj-card">
-            <div class="proj-media proj-media--mono" aria-hidden="true">
-              <svg width="74" height="74" viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 64h56"/>
-                <path d="M18 52V32M14 40h8M14 46h8"/>
-                <path d="M36 44V20M32 28h8M32 38h8"/>
-                <path d="M54 56V28M50 34h8M50 50h8"/>
-                <circle cx="66" cy="24" r="3" stroke="#9E824C"/>
-                <path d="M18 42L36 30L54 44L66 24" stroke="#9E824C" stroke-width="1.2" stroke-dasharray="3 3"/>
-              </svg>
-            </div>
+            <div class="proj-media proj-media--type" aria-hidden="true">MT5</div>
             <div class="proj-content">
               <span class="proj-tag">Automação · MQL5 &amp; Python</span>
               <h3>Automação MQL5 / MetaTrader 5</h3>
@@ -770,28 +759,6 @@
         </div>
 
         <div class="philosophy-band">
-          <!-- Arte sutil de coluna + linhas de neurociência -->
-          <svg class="philosophy-art" viewBox="0 0 320 260" fill="none" aria-hidden="true">
-            <g stroke="#9E824C" stroke-width="1" stroke-linecap="round">
-              <path d="M224 18 C210 68, 240 120, 224 176 C214 206, 220 232, 228 248"/>
-              <ellipse cx="222" cy="40" rx="18" ry="6"/>
-              <ellipse cx="226" cy="68" rx="20" ry="6.5"/>
-              <ellipse cx="230" cy="98" rx="21" ry="7"/>
-              <ellipse cx="226" cy="128" rx="21" ry="7"/>
-              <ellipse cx="222" cy="158" rx="20" ry="6.5"/>
-              <ellipse cx="222" cy="188" rx="18" ry="6"/>
-              <ellipse cx="226" cy="216" rx="15" ry="5"/>
-            </g>
-            <g stroke="#3E6354" stroke-width="0.95" opacity="0.75">
-              <path d="M18 130 H190"/>
-              <path d="M40 130 L64 96 L94 162 L120 110 L146 146 L176 122"/>
-              <circle cx="64" cy="96" r="2.6"/>
-              <circle cx="94" cy="162" r="2.6"/>
-              <circle cx="120" cy="110" r="2.6"/>
-              <circle cx="146" cy="146" r="2.6"/>
-            </g>
-          </svg>
-
           <div class="philosophy-quote">
             <span class="sec-eyebrow">Pensamento crítico</span>
             <blockquote>“Leitura e História ensinam a <em>desconfiar da superfície</em> — o mesmo rigor que aplico ao modelar e interpretar dados.”</blockquote>
@@ -927,12 +894,7 @@
   <footer class="site-footer">
     <div class="wrap footer-in">
       <div class="footer-brand">
-        <svg class="brand-mark" viewBox="0 0 44 44" fill="none" aria-hidden="true">
-          <circle cx="22" cy="22" r="20" stroke="#B69A61" stroke-width="1"/>
-          <path d="M13 13v18M22 13l-9 9 9 9" stroke="#F7F4EC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M32 16.5a7.5 7.5 0 1 0 0 11" stroke="#F7F4EC" stroke-width="2" stroke-linecap="round"/>
-          <circle cx="32" cy="22" r="1.4" fill="#B69A61"/>
-        </svg>
+        <span class="brand-monogram brand-monogram--light" aria-hidden="true">KC</span>
         <div>
           <div class="footer-brand-name">Kleber Carboni</div>
           <div class="footer-brand-sub">Analista de dados e fisioterapeuta · SQL · Power BI · Python</div>
@@ -951,50 +913,6 @@
       <div class="footer-copy">© 2026 Kleber Carboni</div>
     </div>
   </footer>
-
-  <!-- Painel privado de visitas (#admin), preservado sem expor ao visitante comum -->
-  <aside class="vis-badge" id="visBadge" hidden>
-    <button type="button" class="vis-toggle" id="visToggle" aria-expanded="false" aria-controls="visBody" title="Analytics de visitas (admin)">
-      <span class="vis-dot" aria-hidden="true"></span>
-      <span>Visitas — admin</span>
-    </button>
-    <div class="vis-body" id="visBody" hidden>
-      <div class="vis-kpis">
-        <div class="vis-kpi"><b id="kTotal">—</b><span>visitas</span></div>
-        <div class="vis-kpi"><b id="kUniq">—</b><span>visitantes</span></div>
-        <div class="vis-kpi"><b id="kToday">—</b><span>hoje</span></div>
-        <div class="vis-kpi"><b id="kAvg">—</b><span>permanência</span></div>
-      </div>
-      <div>
-        <div class="vis-sec">Este navegador</div>
-        <div class="vis-row"><span>Acessos locais</span><b id="visLocal">—</b></div>
-      </div>
-      <div id="visSetup" class="vis-note" hidden>
-        Backend não configurado. Preencha <code>visitas-config.js</code> para ativar o painel.
-      </div>
-      <div id="visData" hidden>
-        <div class="vis-sec">Organizações</div>
-        <div class="vis-chips" id="visOrgs"></div>
-        <div class="vis-sec">Países / cidades</div>
-        <div class="vis-chips" id="visLocs"></div>
-        <div class="vis-sec">Origens</div>
-        <div class="vis-chips" id="visRefs"></div>
-        <div class="vis-sec">Recentes</div>
-        <div class="vis-tablewrap">
-          <table class="vis-table">
-            <thead>
-              <tr><th>Quando</th><th>Local</th><th>Organização</th><th>Origem</th><th>Dispositivo</th><th>Perman.</th></tr>
-            </thead>
-            <tbody id="visRows"></tbody>
-          </table>
-        </div>
-      </div>
-      <div class="vis-actions">
-        <button type="button" class="vis-btn" id="visRefresh">Atualizar</button>
-        <span class="vis-status" id="visStatus"></span>
-      </div>
-    </div>
-  </aside>
 
   <script src="./assets/js/main.js" defer></script>
 </body>
