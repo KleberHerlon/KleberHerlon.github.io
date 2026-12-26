@@ -141,7 +141,7 @@ button {
   padding: 14px 28px;
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 20px;
 }
 
 .brand {
@@ -249,9 +249,41 @@ button {
   background: var(--green-hover);
 }
 
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border-strong);
+  border-radius: 999px;
+  background: var(--surface-pure);
+  padding: 2px;
+  gap: 2px;
+  flex-shrink: 0;
+  font-family: var(--font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.lang-switch a {
+  text-decoration: none;
+  color: var(--text-muted);
+  padding: 4px 10px;
+  border-radius: 999px;
+  line-height: 1.2;
+  transition: color 0.16s ease, background-color 0.16s ease;
+}
+
+.lang-switch a:hover {
+  color: var(--green);
+}
+
+.lang-switch a[aria-current="page"] {
+  background: var(--green);
+  color: var(--bg);
+}
+
 .nav-toggle {
   display: none;
-  margin-left: auto;
   width: 40px;
   height: 40px;
   border-radius: var(--radius-sm);
@@ -262,6 +294,7 @@ button {
   justify-content: center;
   flex-direction: column;
   gap: 5px;
+  flex-shrink: 0;
 }
 
 .nav-toggle span {
@@ -2140,6 +2173,9 @@ button {
   .nav-toggle {
     display: inline-flex;
   }
+  .lang-switch {
+    margin-left: auto;
+  }
   .nav-menu {
     display: none;
     position: absolute;
@@ -2204,6 +2240,23 @@ button {
 }
 
 @media (max-width: 520px) {
+  .brand-sub {
+    display: none;
+  }
+  .brand-name {
+    font-size: 1.12rem;
+  }
+  .brand-monogram {
+    width: 34px;
+    height: 34px;
+    font-size: 1.05rem;
+  }
+  .nav-in {
+    gap: 10px;
+  }
+  .lang-switch a {
+    padding: 4px 8px;
+  }
   .portrait-col {
     max-width: 100%;
     justify-self: stretch;

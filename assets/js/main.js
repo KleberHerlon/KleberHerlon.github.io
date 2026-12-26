@@ -1,6 +1,23 @@
 (function () {
   'use strict';
 
+  var isEn = /^en/i.test(document.documentElement.lang || '');
+  var i18n = isEn ? {
+    openMenu: 'Open menu',
+    closeMenu: 'Close menu',
+    lightboxLabel: 'Enlarged dashboard preview',
+    closeLightbox: 'Close preview',
+    defaultCaption: 'Dashboard preview',
+    openFull: 'Open full size ↗'
+  } : {
+    openMenu: 'Abrir menu',
+    closeMenu: 'Fechar menu',
+    lightboxLabel: 'Visualização ampliada do dashboard',
+    closeLightbox: 'Fechar visualização',
+    defaultCaption: 'Visualização do dashboard',
+    openFull: 'Abrir em tamanho real ↗'
+  };
+
   /* ---------- Menu mobile acessível ---------- */
   var nav = document.querySelector('.site-nav');
   var navBtn = document.querySelector('.nav-toggle');
@@ -9,14 +26,14 @@
     if (!nav || !navBtn) return;
     nav.classList.remove('open');
     navBtn.setAttribute('aria-expanded', 'false');
-    navBtn.setAttribute('aria-label', 'Abrir menu');
+    navBtn.setAttribute('aria-label', i18n.openMenu);
   }
 
   if (nav && navBtn) {
     navBtn.addEventListener('click', function () {
       var open = nav.classList.toggle('open');
       navBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
-      navBtn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+      navBtn.setAttribute('aria-label', open ? i18n.closeMenu : i18n.openMenu);
     });
 
     Array.prototype.forEach.call(nav.querySelectorAll('.nav-menu a'), function (a) {
@@ -93,7 +110,7 @@
     modal.className = 'lightbox-modal';
     modal.setAttribute('role', 'dialog');
     modal.setAttribute('aria-modal', 'true');
-    modal.setAttribute('aria-label', 'Visualização ampliada do dashboard');
+    modal.setAttribute('aria-label', i18n.lightboxLabel);
 
     var inner = document.createElement('div');
     inner.className = 'lightbox-inner';
@@ -101,7 +118,7 @@
     var closeBtn = document.createElement('button');
     closeBtn.type = 'button';
     closeBtn.className = 'lightbox-close';
-    closeBtn.setAttribute('aria-label', 'Fechar visualização');
+    closeBtn.setAttribute('aria-label', i18n.closeLightbox);
     closeBtn.innerHTML = '&times;';
 
     var modalImg = document.createElement('img');
@@ -118,7 +135,7 @@
     newTab.className = 'lightbox-link';
     newTab.target = '_blank';
     newTab.rel = 'noopener';
-    newTab.textContent = 'Abrir em tamanho real ↗';
+    newTab.textContent = i18n.openFull;
 
     actions.appendChild(newTab);
     inner.appendChild(closeBtn);
@@ -139,8 +156,8 @@
     var openLightbox = function (img) {
       lastFocused = document.activeElement;
       modalImg.src = img.src;
-      modalImg.alt = img.alt || 'Print do dashboard';
-      caption.textContent = img.alt || 'Visualização do dashboard';
+      modalImg.alt = img.alt || i18n.defaultCaption;
+      caption.textContent = img.alt || i18n.defaultCaption;
       newTab.href = img.src;
       modal.classList.add('is-open');
       document.body.style.overflow = 'hidden';

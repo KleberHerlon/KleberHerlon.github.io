@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kleber Carboni — Data Analyst and Physiotherapist | SASYRA · SQL · Power BI · Python</title>
+  <meta name="description" content="Data analyst and physiotherapist building SASYRA, a clinical assessment and follow-up system for physiotherapists, combining SQL, Power BI, Python and health-domain modelling.">
+  <meta name="theme-color" content="#113B2B">
+  <meta name="author" content="Kleber Carboni">
+  <link rel="canonical" href="https://kleberherlon.github.io/en/">
+  <link rel="alternate" hreflang="pt-BR" href="https://kleberherlon.github.io/">
+  <link rel="alternate" hreflang="en" href="https://kleberherlon.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://kleberherlon.github.io/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Kleber Carboni — Data Analyst and Physiotherapist">
+  <meta property="og:description" content="Data, clinical science and a product in production. Building SASYRA (sasyra.com.br) with SQL, Power BI, Python and health-domain modelling.">
+  <meta property="og:image" content="https://kleberherlon.github.io/assets/og.png">
+  <meta property="og:url" content="https://kleberherlon.github.io/en/">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="../assets/css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Kleber Carboni",
+    "url": "https://kleberherlon.github.io/en/",
+    "jobTitle": "Data Analyst and Physiotherapist",
+    "description": "Data analyst and physiotherapist building SASYRA, a clinical assessment and follow-up system for physiotherapists, combining SQL, Power BI, Python and health-domain modelling.",
+    "knowsAbout": ["SQL", "SAP HANA", "DataSphere", "Tibco TDV", "Databricks", "PostgreSQL", "Power BI", "DAX", "Power Query M", "Python", "Pandas", "Excel", "Physiotherapy", "Health-domain modelling", "ICF/WHO"],
+    "knowsLanguage": [
+      { "@type": "Language", "name": "Portuguese", "alternateName": "pt-BR" },
+      { "@type": "Language", "name": "English", "alternateName": "en" }
+    ],
+    "sameAs": [
+      "https://sasyra.com.br",
+      "https://www.linkedin.com/in/kleber-herlon-analista-de-dados",
+      "https://github.com/KleberHerlon"
+    ],
+    "email": "mailto:kleberherlonsc@gmail.com"
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip" href="#content">Skip to main content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-nav">
+    <div class="nav-in">
+      <a class="brand" href="#top" aria-label="Kleber Carboni — home">
+        <span class="brand-monogram" aria-hidden="true">KC</span>
+        <span class="brand-text">
+          <span class="brand-name">Kleber Carboni</span>
+          <span class="brand-sub">Data · Health</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#sasyra">SASYRA</a></li>
+          <li><a href="#data">Data &amp; BI</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a class="nav-cta" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+
+      <div class="lang-switch" role="navigation" aria-label="Select language">
+        <a href="../" hreflang="pt-BR" lang="pt-BR">PT</a>
+        <a href="./" hreflang="en" lang="en" aria-current="page">EN</a>
+      </div>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="scientific-grid" aria-hidden="true"></div>
+
+    <div class="wrap">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="gold-dot" aria-hidden="true"></span> Data Analyst · Physiotherapist · Brazil (Remote)</p>
+          <h1 class="hero-title">Kleber Carboni</h1>
+          <p class="hero-subtitle">Data Analyst and Physiotherapist</p>
+
+          <p class="hero-pt">Data, clinical science and a product in production.</p>
+          <p class="hero-en">Data analyst and physiotherapist building SASYRA, a clinical assessment and follow-up system for physiotherapists, combining SQL, Power BI, Python and health-domain modelling.</p>
+
+          <div class="hero-lang" aria-label="Languages">
+            <span><strong>Languages:</strong> Portuguese (native)</span>
+            <span aria-hidden="true">·</span>
+            <span>English (basic, in progress)</span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#sasyra">Explore SASYRA <span aria-hidden="true">→</span></a>
+            <a class="btn btn-secondary" href="#data">Data &amp; BI Experience</a>
+            <a class="btn btn-link" href="../assets/Curriculo_Kleber_Carboni.pdf" download>CV (PT-BR PDF)</a>
+          </div>
+        </div>
+
+        <aside class="portrait-col" aria-label="Professional portrait">
+          <figure class="portrait-figure">
+            <div class="portrait-frame has-photo">
+              <img
+                id="portraitImg"
+                class="portrait-img"
+                src="../assets/kleber-portrait.jpg"
+                alt="Professional portrait of Kleber Carboni"
+                width="340"
+                height="425"
+                loading="eager"
+                decoding="async"
+              >
+              <div class="portrait-fallback" role="img" aria-label="KC monogram">
+                <span class="portrait-fallback-monogram">KC</span>
+                <span class="portrait-fallback-label">Kleber Carboni</span>
+              </div>
+            </div>
+            <figcaption class="portrait-caption">
+              <span class="gold-dot" aria-hidden="true"></span>
+              <span>Kleber Carboni · Data &amp; Physiotherapy</span>
+            </figcaption>
+          </figure>
+        </aside>
+      </div>
+
+      <div class="facts-strip" role="list" aria-label="Key facts">
+        <div class="fact-item" role="listitem">
+          <div class="fact-num">Dec 2026</div>
+          <div class="fact-lbl">SASYRA live in production at sasyra.com.br, continuously improved</div>
+        </div>
+        <div class="fact-item" role="listitem">
+          <div class="fact-num">81</div>
+          <div class="fact-lbl">tests and maneuvers in SASYRA (42 with demonstration video)</div>
+        </div>
+        <div class="fact-item" role="listitem">
+          <div class="fact-num">116</div>
+          <div class="fact-lbl">accessible scales and questionnaires in the system</div>
+        </div>
+        <div class="fact-item" role="listitem">
+          <div class="fact-num">6</div>
+          <div class="fact-lbl">interactive Power BI dashboards published in this portfolio</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Static discipline band -->
+  <div class="stack-band" aria-label="Core skills">
+    <div class="wrap">
+      <ul class="stack-band-list">
+        <li>SQL</li>
+        <li>SAP HANA</li>
+        <li>DataSphere</li>
+        <li>Tibco TDV</li>
+        <li>Databricks</li>
+        <li>PostgreSQL</li>
+        <li>Power BI (DAX &amp; M)</li>
+        <li>Python / Pandas</li>
+        <li>Health-Domain Modelling</li>
+      </ul>
+    </div>
+  </div>
+
+  <main id="content">
+
+    <!-- ============ SASYRA — FLAGSHIP PRODUCT ============ -->
+    <section class="section" id="sasyra">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-main">
+            <span class="sec-eyebrow">Flagship Project · Live Product</span>
+            <h2 class="sec-title">SASYRA: <em>structured clinical assessment</em></h2>
+          </div>
+          <p class="sec-lead">Finished product launched in December 2026 at <a href="https://sasyra.com.br" target="_blank" rel="noopener">sasyra.com.br</a> — ready to use, under continuous improvement with new modules and features.</p>
+        </div>
+
+        <article class="sasyra-intro">
+          <div>
+            <span class="flag-pill"><span class="gold-dot" aria-hidden="true"></span> Ready to use · Launched December 2026</span>
+            <h3 class="sasyra-wordmark">SASYRA<span>.</span></h3>
+            <p class="sasyra-desc">SASYRA is a system built to speed up and guide clinical practice, with standardized assessments and fast, efficient patient follow-up. It serves <strong>autonomous physiotherapists</strong> and <strong>rehabilitation clinics</strong>, and continues to receive new modules and features.</p>
+            <p class="sasyra-scope-note"><strong>Clear focus:</strong> it is not generic clinic management software or an exercise library. It focuses on structured clinical reasoning — from guided assessment to session follow-up and a clean clinical report.</p>
+          </div>
+
+          <div class="sasyra-intro-side">
+            <div class="sasyra-mini-stats" aria-label="Real product numbers">
+              <div class="sms-item">
+                <b>3</b>
+                <span>active modules (+4 in development)</span>
+              </div>
+              <div class="sms-item">
+                <b>~5 min</b>
+                <span>guided assessment</span>
+              </div>
+              <div class="sms-item">
+                <b>81</b>
+                <span>tests and maneuvers (42 with video)</span>
+              </div>
+              <div class="sms-item">
+                <b>116</b>
+                <span>scales and questionnaires</span>
+              </div>
+            </div>
+
+            <div class="sasyra-actions">
+              <a class="btn btn-primary" href="https://sasyra.com.br" target="_blank" rel="noopener">Visit sasyra.com.br <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-secondary" href="#contact">Ask about SASYRA</a>
+            </div>
+          </div>
+        </article>
+
+        <p class="mockup-caption">
+          <span class="gold-dot" aria-hidden="true"></span>
+          <span>Clean representation of the 4 main clinical workflow screens using real SASYRA numbers (no patient data, user counts or revenue).</span>
+        </p>
+
+        <!-- 4 clean, large, legible UI screens -->
+        <div class="sasyra-screens">
+
+          <!-- Screen 01: Dashboard & Modules -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">01 · Dashboard &amp; Modules</span>
+              <span class="screen-url">sasyra.com.br</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Clinical modules overview</h3>
+                <span>Ready to use</span>
+              </div>
+
+              <div class="ui-grid-4">
+                <div class="ui-metric">
+                  <b>81</b>
+                  <small>tests and maneuvers (42 with demonstration video)</small>
+                </div>
+                <div class="ui-metric">
+                  <b>116</b>
+                  <small>accessible scales and questionnaires</small>
+                </div>
+                <div class="ui-metric">
+                  <b>3 active</b>
+                  <small>clinical modules ready for practice</small>
+                </div>
+                <div class="ui-metric">
+                  <b>~5 min</b>
+                  <small>target duration for guided assessment</small>
+                </div>
+              </div>
+
+              <div>
+                <div class="ui-label">Clinical modules</div>
+                <div class="ui-mod-grid">
+                  <div class="ui-mod"><span>Orthopedics</span><span class="ui-badge ui-badge--on">Active</span></div>
+                  <div class="ui-mod"><span>Neurofunctional</span><span class="ui-badge ui-badge--on">Active</span></div>
+                  <div class="ui-mod"><span>Cardiorespiratory</span><span class="ui-badge ui-badge--on">Active</span></div>
+                  <div class="ui-mod"><span>+4 modules</span><span class="ui-badge ui-badge--next">In progress</span></div>
+                </div>
+              </div>
+
+              <div class="ui-pill-row">
+                <span class="ui-pill">Guided assessment</span>
+                <span class="ui-pill">Express mode</span>
+                <span class="ui-pill">Session follow-up</span>
+                <span class="ui-pill">Clinical report</span>
+              </div>
+            </div>
+            <div class="screen-foot">Direct access to the 3 active modules and the full assessment, follow-up and reporting workflow.</div>
+          </article>
+
+          <!-- Screen 02: Guided Assessment & Pain Map -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">02 · Guided Assessment &amp; Pain Map</span>
+              <span class="screen-url">~5 minutes</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Standardized intake</h3>
+                <span>Voice · Click · Express</span>
+              </div>
+
+              <div class="ui-stepper" aria-label="Guided assessment steps">
+                <span class="ui-step-chip is-done">1. Complaint</span>
+                <span class="ui-step-chip is-current">2. Pain map</span>
+                <span class="ui-step-chip">3. Exam</span>
+                <span class="ui-step-chip">4. Tests</span>
+                <span class="ui-step-chip">5. Scales</span>
+                <span class="ui-step-chip">6. ICF</span>
+              </div>
+
+              <div class="ui-map-panel">
+                <div class="ui-map-tabs">
+                  <span class="ui-label" style="margin-bottom:0;">Clickable pain map</span>
+                  <div class="ui-tab-pair" aria-hidden="true">
+                    <span>Front</span>
+                    <span class="on">Back</span>
+                  </div>
+                </div>
+                <div class="ui-regions" aria-label="Sample selectable regions">
+                  <span class="ui-region">Cervical</span>
+                  <span class="ui-region">Thoracic</span>
+                  <span class="ui-region is-selected">Lumbar</span>
+                  <span class="ui-region">Shoulder L/R</span>
+                  <span class="ui-region is-selected">Glutes</span>
+                  <span class="ui-region">Knee L/R</span>
+                </div>
+              </div>
+
+              <div class="ui-row-list">
+                <div class="ui-row-item"><span>Tests and maneuvers library</span><em>81 items · 42 videos</em></div>
+                <div class="ui-row-item"><span>Scales and questionnaires</span><em>116 accessible</em></div>
+                <div class="ui-row-item"><span>Fast input modes</span><em>Voice command · Express</em></div>
+              </div>
+            </div>
+            <div class="screen-foot">Fast front/back pain mapping by click, voice command or Express mode — built for real appointments.</div>
+          </article>
+
+          <!-- Screen 03: Guided Session Follow-up -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">03 · Guided Follow-up</span>
+              <span class="screen-url">Per session</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Longitudinal tracking</h3>
+                <span>Session delta</span>
+              </div>
+
+              <div class="ui-field-grid">
+                <div class="ui-field">
+                  <small>Dose</small>
+                  <strong>Treatment, load &amp; volume</strong>
+                </div>
+                <div class="ui-field">
+                  <small>Pain</small>
+                  <strong>VAS / clinical response</strong>
+                </div>
+                <div class="ui-field">
+                  <small>Adherence</small>
+                  <strong>Plan continuity</strong>
+                </div>
+                <div class="ui-field">
+                  <small>Session scale</small>
+                  <strong>Structured reassessment</strong>
+                </div>
+              </div>
+
+              <div class="ui-delta-box">
+                <div class="ui-label" style="color:var(--green);margin-bottom:0;">Structured comparison across sessions</div>
+                <div class="ui-delta-flow">
+                  <div class="ui-delta-node">Baseline<br>assessment</div>
+                  <span class="ui-delta-arrow" aria-hidden="true">→</span>
+                  <div class="ui-delta-node">Session<br>history</div>
+                  <span class="ui-delta-arrow" aria-hidden="true">→</span>
+                  <div class="ui-delta-node">Objective<br>delta</div>
+                </div>
+              </div>
+
+              <div class="ui-pill-row">
+                <span class="ui-pill">Ordered history</span>
+                <span class="ui-pill">Next-session goal</span>
+                <span class="ui-pill">No loose spreadsheets</span>
+              </div>
+            </div>
+            <div class="screen-foot">Each session feeds a comparable record of dose, pain, adherence, history and delta over time.</div>
+          </article>
+
+          <!-- Screen 04: Clean Clinical Report -->
+          <article class="screen-card">
+            <div class="screen-bar">
+              <span class="screen-step">04 · Clean Clinical Report</span>
+              <span class="screen-url">Patient &amp; physician</span>
+            </div>
+            <div class="screen-body">
+              <div class="ui-head">
+                <h3>Ready-to-share document</h3>
+                <span>Clear layout</span>
+              </div>
+
+              <div class="ui-report-sheet">
+                <div class="ui-report-top">
+                  <b>SASYRA</b>
+                  <span>Clinical report</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Assessment summary</strong>
+                  <span>Complaint, pain &amp; physical exam</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Tests &amp; scales</strong>
+                  <span>Structured results</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Automatic ICF/WHO</strong>
+                  <span>Codes &amp; qualifiers</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Session follow-up</strong>
+                  <span>History, adherence &amp; delta</span>
+                </div>
+                <div class="ui-report-section">
+                  <strong>Evidence support</strong>
+                  <span>PubMed · PEDro · Cochrane</span>
+                </div>
+              </div>
+
+              <div class="ui-pill-row">
+                <span class="ui-pill">Full export</span>
+                <span class="ui-pill">Objective language</span>
+                <span class="ui-pill">Ready to share</span>
+              </div>
+            </div>
+            <div class="screen-foot">Clean, readable report prepared for both the patient and the referring physician.</div>
+          </article>
+
+        </div>
+
+        <!-- Commercial, Product Integrity & Honest Role Summary -->
+        <div class="sasyra-summary">
+          <div class="ss-col">
+            <p class="ss-kicker">Trial &amp; Billing</p>
+            <h3>Recurring plans (BRL)</h3>
+            <p><strong>No-card trial:</strong> 7 days or 5 AI assessments to test the real clinical workflow.</p>
+            <div class="plans-inline" aria-label="SASYRA monthly plans">
+              <div class="plan-chip">
+                <div class="plan-name">Essential</div>
+                <div class="plan-price">R$ 69.90<small>/month</small></div>
+              </div>
+              <div class="plan-chip featured">
+                <div class="plan-name">Combo</div>
+                <div class="plan-price">R$ 119.90<small>/month</small></div>
+              </div>
+              <div class="plan-chip">
+                <div class="plan-name">All Access</div>
+                <div class="plan-price">R$ 149.90<small>/month</small></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ss-col">
+            <p class="ss-kicker">Quality &amp; Data Rights</p>
+            <h3>Built like a real product</h3>
+            <p>Separate staging and production environments, logged-in validation as a physiotherapist, and <strong>read-only access with full record export</strong> after cancellation or trial end — professionals keep their records.</p>
+          </div>
+
+          <div class="ss-col">
+            <p class="ss-kicker">My Role (Honestly)</p>
+            <h3>Direction, domain &amp; launch</h3>
+            <p><strong>Product direction, clinical domain, data modelling, validation, prioritization and launch</strong>, using AI as a building tool — without inventing a large team, paying users, revenue, extra degrees or fluency.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DATA & BI ============ -->
+    <section class="section section--alt" id="data">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-main">
+            <span class="sec-eyebrow">Data &amp; BI Experience</span>
+            <h2 class="sec-title">From SAP pipelines to <em>executive dashboards</em></h2>
+          </div>
+          <p class="sec-lead">Operational dashboards, KPIs and data pipelines across corporate operations and the healthcare domain.</p>
+        </div>
+
+        <div class="tech-grid">
+          <article class="pillar-card">
+            <span class="pillar-num"><span class="gold-dot" aria-hidden="true"></span> 01 · SQL &amp; Databases</span>
+            <h3>Data Ecosystem</h3>
+            <p>Extraction, modelling, analytical views and SAP pipelines integrating multiple corporate sources and relational databases.</p>
+            <div class="chip-row">
+              <span class="chip">SAP HANA</span>
+              <span class="chip">DataSphere</span>
+              <span class="chip">Tibco TDV</span>
+              <span class="chip">Databricks</span>
+              <span class="chip">PostgreSQL</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num"><span class="gold-dot" aria-hidden="true"></span> 02 · BI &amp; KPIs</span>
+            <h3>Visualization &amp; Decisions</h3>
+            <p>Operational dashboards and management KPIs covering deadlines, quality, procurement, portfolios and team capacity.</p>
+            <div class="chip-row">
+              <span class="chip">Power BI</span>
+              <span class="chip">DAX</span>
+              <span class="chip">Power Query M</span>
+              <span class="chip">Excel</span>
+            </div>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num"><span class="gold-dot" aria-hidden="true"></span> 03 · Automation</span>
+            <h3>Python &amp; Pipelines</h3>
+            <p>ETL scripts, data cleaning, metric engines and automated D-1 routines to reduce manual work and keep data reliable.</p>
+            <div class="chip-row">
+              <span class="chip">Python</span>
+              <span class="chip">Pandas</span>
+              <span class="chip">SAP Pipelines</span>
+              <span class="chip">Modelling</span>
+            </div>
+          </article>
+        </div>
+
+        <p class="subsection-label">Work experience</p>
+        <div class="timeline">
+          <article class="job">
+            <div class="job-head">
+              <h3>Operations Supervisor (Data) — Infotec Brasil</h3>
+              <span class="job-when">Oct 2023 – Apr 2026 · Remote</span>
+            </div>
+            <p><strong>Backlog reduction ("Zero R100"):</strong> strategic dashboard for critical work orders that cleared a 100-day operational backlog and kept deadlines under preventive monitoring.</p>
+            <p><strong>Operational monitoring:</strong> RAG status KPI dashboard matching assets with service orders to reduce response time to field interventions.</p>
+            <p><strong>SAP pipelines:</strong> automated D-1 extraction, leave planning and offshore inventory tracking — eliminating tool shortages and contractual penalties.</p>
+            <div class="job-stack">SAP HANA · DataSphere · Tibco TDV · Databricks · SQL · Power BI (DAX &amp; Power Query M) · Python/Pandas · Excel</div>
+          </article>
+
+          <article class="job">
+            <div class="job-head">
+              <h3>Data Analyst — Independent Contractor</h3>
+              <span class="job-when">Dec 2021 – Jun 2023 · São Paulo, Brazil</span>
+            </div>
+            <p><strong>BI consulting:</strong> dashboards to structure corporate KPIs and management reporting for decision-making.</p>
+            <p><strong>Data preparation:</strong> extraction and transformation with SQL and Python/Pandas, descriptive analysis and reporting support.</p>
+            <div class="job-stack">SQL · PostgreSQL · Python/Pandas · Power BI · Excel</div>
+          </article>
+
+          <article class="job">
+            <div class="job-head">
+              <h3>Systems Development Analyst — Boldcron Technologies</h3>
+              <span class="job-when">Sep 2010 – May 2012 · São José dos Campos, Brazil</span>
+            </div>
+            <p>Dashboards over high-volume financial and operational transactions, ETL flows, product metric mapping and A/B testing.</p>
+          </article>
+
+          <article class="job">
+            <div class="job-head">
+              <h3>Data Communications Technician — Sonda Procwork</h3>
+              <span class="job-when">Sep 2009 – Jan 2010 · São Paulo, Brazil</span>
+            </div>
+            <p>Daily KPI monitoring dashboards for stakeholders, supported by Python automation scripts and SQL queries.</p>
+          </article>
+        </div>
+
+        <p class="subsection-label">Power BI dashboards (interactive demos)</p>
+        <div class="editorial-note">
+          <span class="gold-dot" aria-hidden="true"></span>
+          <div><strong>Fictional and anonymized data (LGPD):</strong> the demos below preserve only the structure, business logic and data models. Numbers, names, identifiers and companies are simulated. Note: interactive demo pages are currently in Portuguese. Click any image to enlarge.</div>
+        </div>
+
+        <div class="dash-grid">
+          <article class="dash-card">
+            <div class="dash-thumb">
+              <span class="dash-badge">Power BI</span>
+              <img src="../assets/dashboards/evpro.png" alt="EVPro dashboard showing project and action tracking" loading="lazy">
+            </div>
+            <div class="dash-body">
+              <span class="dash-cat">Action Tracking</span>
+              <h3>EVPro — Projects &amp; Actions</h3>
+              <p>Tracking execution of actions and studies (status, deadlines met, delays and deliveries) across 40+ consolidated pages.</p>
+              <div class="card-links">
+                <a href="../evpro/">Open demo (PT) →</a>
+                <a class="secondary-link" href="../assets/dashboards/evpro.png" target="_blank" rel="noopener">Full image</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="dash-card">
+            <div class="dash-thumb">
+              <span class="dash-badge">Power BI</span>
+              <img src="../assets/dashboards/projetos.png" alt="Projects and Improvements portfolio dashboard" loading="lazy">
+            </div>
+            <div class="dash-body">
+              <span class="dash-cat">Portfolio</span>
+              <h3>Projects &amp; Improvements (GM)</h3>
+              <p>Breakdown by unit, platform, stage, deadline, owner and delay in days to manage operational improvements.</p>
+              <div class="card-links">
+                <a href="../projetos/">Open demo (PT) →</a>
+                <a class="secondary-link" href="../assets/dashboards/projetos.png" target="_blank" rel="noopener">Full image</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="dash-card">
+            <div class="dash-thumb">
+              <span class="dash-badge">Power BI</span>
+              <img src="../assets/dashboards/nc-pareto.png" alt="Non-conformities Pareto analysis dashboard" loading="lazy">
+            </div>
+            <div class="dash-body">
+              <span class="dash-cat">Quality</span>
+              <h3>NC Pareto — Non-Conformities</h3>
+              <p>80/20 Pareto analysis of failures by operation, cumulative share and target comparison to prioritize root causes.</p>
+              <div class="card-links">
+                <a href="../nc-pareto/">Open demo (PT) →</a>
+                <a class="secondary-link" href="../assets/dashboards/nc-pareto.png" target="_blank" rel="noopener">Full image</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="dash-card">
+            <div class="dash-thumb">
+              <span class="dash-badge">Power BI</span>
+              <img src="../assets/dashboards/mrp.png" alt="MRP procurement and inventory dashboard" loading="lazy">
+            </div>
+            <div class="dash-body">
+              <span class="dash-cat">Procurement</span>
+              <h3>Supply &amp; Inventory — MRP</h3>
+              <p>Stock levels, requisitions, purchase orders, delivery priority and reorder points across plants and warehouses.</p>
+              <div class="card-links">
+                <a href="../mrp/">Open demo (PT) →</a>
+                <a class="secondary-link" href="../assets/dashboards/mrp.png" target="_blank" rel="noopener">Full image</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="dash-card">
+            <div class="dash-thumb">
+              <span class="dash-badge">Power BI</span>
+              <img src="../assets/dashboards/carteiras.png" alt="Portfolio evolution dashboard over time" loading="lazy">
+            </div>
+            <div class="dash-body">
+              <span class="dash-cat">Finance</span>
+              <h3>Portfolio Evolution</h3>
+              <p>Time-series consolidation of offshore portfolio activity and performance for quick trend reading.</p>
+              <div class="card-links">
+                <a href="../evolucao_carteiras/">Open demo (PT) →</a>
+                <a class="secondary-link" href="../assets/dashboards/carteiras.png" target="_blank" rel="noopener">Full image</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="dash-card">
+            <div class="dash-thumb">
+              <span class="dash-badge">Power BI</span>
+              <img src="../assets/dashboards/hc-hp.png" alt="Confirmed vs planned hours dashboard" loading="lazy">
+            </div>
+            <div class="dash-body">
+              <span class="dash-cat">Workforce &amp; Load</span>
+              <h3>Confirmed vs. Planned Hours</h3>
+              <p>Comparison between confirmed and planned hours per unit, highlighting deviations to support capacity planning.</p>
+              <div class="card-links">
+                <a href="../hc-hp/">Open demo (PT) →</a>
+                <a class="secondary-link" href="../assets/dashboards/hc-hp.png" target="_blank" rel="noopener">Full image</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SECONDARY PROJECTS ============ -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-main">
+            <span class="sec-eyebrow">Other Work</span>
+            <h2 class="sec-title">Secondary <em>projects</em></h2>
+          </div>
+          <p class="sec-lead">Smaller initiatives in data modelling, product design and automation — kept secondary to SASYRA and core Data &amp; BI work.</p>
+        </div>
+
+        <div class="secondary-grid">
+          <article class="proj-card">
+            <div class="proj-media">
+              <img src="../assets/projetos/memorias.svg" alt="Memórias — non-commercial shared memories project with consent" loading="lazy">
+            </div>
+            <div class="proj-content">
+              <span class="proj-tag">Non-commercial · PostgreSQL + RLS</span>
+              <h3>Memórias</h3>
+              <p>A non-commercial shared-memories project with explicit consent from mentioned people, 30-day freezing of the original story and layered notes — no algorithms and no likes.</p>
+              <div class="card-links">
+                <a href="https://kleberherlon.github.io/memorias/" target="_blank" rel="noopener">Open project ↗</a>
+                <a class="secondary-link" href="https://github.com/KleberHerlon/memorias" target="_blank" rel="noopener">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-media">
+              <img src="../assets/projetos/kafe-dashboard.svg" alt="Kafé Artesanal — sales management and financial BI dashboard" loading="lazy">
+            </div>
+            <div class="proj-content">
+              <span class="proj-tag">Financial BI · P&amp;L &amp; Costs</span>
+              <h3>Kafé Artesanal</h3>
+              <p>Sales tracking and financial dashboard featuring simplified P&amp;L, categorized cost centers, net margin, average ticket and CSV exports backed by PostgreSQL (RLS).</p>
+              <div class="card-links">
+                <a href="https://kafe-artesanal.relatos.workers.dev/" target="_blank" rel="noopener">Open project ↗</a>
+                <a class="secondary-link" href="https://github.com/KleberHerlon/kafe-artesanal" target="_blank" rel="noopener">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-media proj-media--type" aria-hidden="true">MT5</div>
+            <div class="proj-content">
+              <span class="proj-tag">Automation · MQL5 &amp; Python</span>
+              <h3>MQL5 / MetaTrader 5 Automation</h3>
+              <p>MQL5 scripts for MetaTrader 5 with backtesting and execution tracking, paired with a Python analyzer that computes statistical KPIs (win rate, profit factor, Sharpe and drawdown).</p>
+              <div class="card-links">
+                <a href="../PerformanceRoboMetatrader/">View analyzer →</a>
+                <a class="secondary-link" href="https://github.com/KleberHerlon/KleberHerlon.github.io/tree/main/PerformanceRoboMetatrader" target="_blank" rel="noopener">Source code</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="proj-card">
+            <div class="proj-media">
+              <img src="../assets/projetos/cumes-e-vales.svg" alt="Dashboards and data visualization studies" loading="lazy">
+            </div>
+            <div class="proj-content">
+              <span class="proj-tag">Dashboards &amp; Studies</span>
+              <h3>Dashboards &amp; Visualizations</h3>
+              <p>Supporting panels and ETL pipelines: web monitoring for trading bots, a 3D liquidity visualizer and Brazilian REIT (FII) scraping and normalization scripts.</p>
+              <div class="card-links">
+                <a href="../dash_online/">Robot Dashboard →</a>
+                <a class="secondary-link" href="https://kleberherlon.github.io/cumes-e-vales/" target="_blank" rel="noopener">Cumes &amp; Vales ↗</a>
+                <a class="secondary-link" href="../Cotacao_FIIs/">FIIs ETL</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION & CRITICAL THINKING ============ -->
+    <section class="section section--alt" id="education">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="sec-head-main">
+            <span class="sec-eyebrow">Education &amp; Background</span>
+            <h2 class="sec-title">Two degrees, <em>one critical method</em></h2>
+          </div>
+          <p class="sec-lead">Technical training to structure data and clinical training to understand the real domain — grounded in continuous reading and History.</p>
+        </div>
+
+        <div class="edu-grid">
+          <article class="edu-card">
+            <p class="edu-kicker">Degree · Technology</p>
+            <h3>Systems Analysis and Development</h3>
+            <p>Foundation in programming logic, databases, data modelling, software engineering and information architecture — the core behind my work in SQL, BI, ETL and product.</p>
+          </article>
+
+          <article class="edu-card">
+            <p class="edu-kicker">Degree · Healthcare</p>
+            <h3>Physiotherapy</h3>
+            <p>Clinical training in assessment, pain, function, validated scales, ICF/WHO and evidence-based practice — allowing me to model health data directly, without translation gaps.</p>
+          </article>
+        </div>
+
+        <div class="philosophy-band">
+          <div class="philosophy-quote">
+            <span class="sec-eyebrow">Critical thinking</span>
+            <blockquote>“Reading and History teach us to <em>question the surface</em> — the same rigor I apply when modelling and interpreting data.”</blockquote>
+            <p>From Sagan to Machado, from Graeber to Alexievich: studying context, method and evidence prevents rushed conclusions in both corporate analytics and clinical practice.</p>
+          </div>
+
+          <div class="reading-box">
+            <div class="reading-num">52</div>
+            <div class="reading-label">books read in 2026 — History, science, literature, philosophy and politics.</div>
+            <button class="books-toggle" id="booksToggle" type="button" aria-expanded="false" aria-controls="booksPanel">
+              <span>View full reading list (original titles)</span>
+              <span class="bt-chev" aria-hidden="true">▾</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="books-panel" id="booksPanel" hidden>
+          <div class="book-filters" role="group" aria-label="Filter books by category">
+            <button class="fbtn on" type="button" data-cat="todas" aria-pressed="true">All</button>
+            <button class="fbtn" type="button" data-cat="História" aria-pressed="false">History</button>
+            <button class="fbtn" type="button" data-cat="Ciência" aria-pressed="false">Science</button>
+            <button class="fbtn" type="button" data-cat="Literatura" aria-pressed="false">Literature</button>
+            <button class="fbtn" type="button" data-cat="Política" aria-pressed="false">Politics &amp; Society</button>
+            <button class="fbtn" type="button" data-cat="Filosofia" aria-pressed="false">Philosophy</button>
+          </div>
+
+          <div class="read-grid" id="bookGrid">
+            <article class="book" data-cat="História"><span class="n">01</span><h4>A Noite</h4><span class="a">Elie Wiesel</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Política"><span class="n">02</span><h4>Do Socialismo Utópico ao Socialismo Científico</h4><span class="a">Friedrich Engels</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Política"><span class="n">03</span><h4>As Três Montanhas</h4><span class="a">Samuel (Vergonha Alheia)</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Política"><span class="n">04</span><h4>Os Condenados da Terra</h4><span class="a">Frantz Fanon</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="História"><span class="n">05</span><h4>Paz, Pão e Terra</h4><span class="a">João Pedro Fragoso</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">06</span><h4>O Alienista</h4><span class="a">Machado de Assis</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">07</span><h4>A Metamorfose</h4><span class="a">Franz Kafka</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Política"><span class="n">08</span><h4>Raça, Classe e Revolução</h4><span class="a">Clóvis Moura</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Ciência"><span class="n">09</span><h4>Bilhões e Bilhões</h4><span class="a">Carl Sagan</span><span class="cat">Science</span></article>
+            <article class="book" data-cat="Ciência"><span class="n">10</span><h4>O Mundo Assombrado pelos Demônios</h4><span class="a">Carl Sagan</span><span class="cat">Science</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">11</span><h4>O Manto Amarelo</h4><span class="a">Liu Cixin</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="História"><span class="n">12</span><h4>Sobre a Grande Guerra Patriótica</h4><span class="a">João Pitilo</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">13</span><h4>Aço Vermelho</h4><span class="a">João Pitilo</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">14</span><h4>O Exército Vermelho na Mira de Vargas</h4><span class="a">João Pitilo</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">15</span><h4>Noites Brancas</h4><span class="a">Fiódor Dostoiévski</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">16</span><h4>Gente Pobre</h4><span class="a">Fiódor Dostoiévski</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">17</span><h4>Bruxas da Noite</h4><span class="a">Ritanna Armeni</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">18</span><h4>O Caderno Rosa de Lori Lamby</h4><span class="a">Hilda Hilst</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Ciência"><span class="n">19</span><h4>Casa das Estrelas</h4><span class="a">Javier Naranjo</span><span class="cat">Science</span></article>
+            <article class="book" data-cat="História"><span class="n">20</span><h4>A Guerra Não Tem Rosto de Mulher</h4><span class="a">Svetlana Aleksiévitch</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">21</span><h4>O Último da Tribo</h4><span class="a">Monte Reel</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">22</span><h4>Escravidão e Pós-Abolição no Vale do Paraíba Paulista</h4><span class="a">Mário de Souza Martins Neto</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Política"><span class="n">23</span><h4>Pedagogia do Oprimido</h4><span class="a">Paulo Freire</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Política"><span class="n">24</span><h4>O Que o Dinheiro Não Compra</h4><span class="a">Michael J. Sandel</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="História"><span class="n">25</span><h4>Eu Sou o Último Judeu</h4><span class="a">Chil Rajchman</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">26</span><h4>Vozes de Tchernóbil</h4><span class="a">Svetlana Aleksiévitch</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">27</span><h4>Sangue Sobre Bright Haven</h4><span class="a">M. L. Wang</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">28</span><h4>Os Meninos do Brasil</h4><span class="a">Ira Levin</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">29</span><h4>Os Dois Morrem no Final</h4><span class="a">Adam Silvera</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Política"><span class="n">30</span><h4>O Príncipe</h4><span class="a">Nicolau Maquiavel</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="História"><span class="n">31</span><h4>O Despertar de Tudo</h4><span class="a">David Graeber &amp; David Wengrow</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">32</span><h4>Dívida: Os Primeiros 5.000 Anos</h4><span class="a">David Graeber</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">33</span><h4>Narrativa da Vida de Frederick Douglass</h4><span class="a">Frederick Douglass</span><span class="cat">History</span></article>
+            <article class="book" data-cat="História"><span class="n">34</span><h4>E Sojourner Truth Falou…</h4><span class="a">Sojourner Truth</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Política"><span class="n">35</span><h4>O Capital (Resumo/Introdução)</h4><span class="a">Karl Marx</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">36</span><h4>Nos Bastidores</h4><span class="a">Clarice Lispector</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="História"><span class="n">37</span><h4>Incidentes na Vida de uma Escrava</h4><span class="a">Harriet Jacobs</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">38</span><h4>Ami, o Menino das Estrelas</h4><span class="a">Enrique Barrios</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="História"><span class="n">39</span><h4>O Engenheiro da Morte</h4><span class="a">Mark Felton</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">40</span><h4>A Alpinista</h4><span class="a">Dino Buzzati</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="História"><span class="n">41</span><h4>Hiroshima</h4><span class="a">John Hersey</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">42</span><h4>Morte e Vida Severina</h4><span class="a">João Cabral de Melo Neto</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">43</span><h4>Vidas Secas</h4><span class="a">Graciliano Ramos</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="Política"><span class="n">44</span><h4>Veias Abertas da América Latina</h4><span class="a">Eduardo Galeano</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Filosofia"><span class="n">45</span><h4>Sobre a Brevidade da Vida</h4><span class="a">Sêneca</span><span class="cat">Philosophy</span></article>
+            <article class="book" data-cat="História"><span class="n">46</span><h4>História da Bruxaria</h4><span class="a">Jeffrey B. Russell</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Ciência"><span class="n">47</span><h4>Armas, Germes e Aço</h4><span class="a">Jared Diamond</span><span class="cat">Science</span></article>
+            <article class="book" data-cat="Política"><span class="n">48</span><h4>Calibã e a Bruxa</h4><span class="a">Silvia Federici</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Literatura"><span class="n">49</span><h4>O Homem que Calculava</h4><span class="a">Malba Tahan</span><span class="cat">Literature</span></article>
+            <article class="book" data-cat="História"><span class="n">50</span><h4>Conquistadores</h4><span class="a">Roger Crowley</span><span class="cat">History</span></article>
+            <article class="book" data-cat="Política"><span class="n">51</span><h4>Do Bom Escravo ao Mau Cidadão</h4><span class="a">Clóvis de Moura</span><span class="cat">Politics</span></article>
+            <article class="book" data-cat="Filosofia"><span class="n">52</span><h4>Homo Ludens</h4><span class="a">Johan Huizinga</span><span class="cat">Philosophy</span></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <span class="sec-eyebrow">Contact &amp; Links</span>
+          <h2 class="sec-title">Let’s <em>talk</em></h2>
+          <p class="sec-lead sec-lead--wide">Open to remote opportunities in Data Analysis, BI and health-domain modelling — and direct conversations about SASYRA.</p>
+          <p style="margin-top:14px;font-family:var(--font-mono);font-size:0.74rem;color:var(--sage);">Portuguese (native) · English (basic, in progress)</p>
+
+          <div class="hero-actions" style="margin-top:24px;">
+            <a class="btn btn-primary" href="mailto:kleberherlonsc@gmail.com">Send email</a>
+            <a class="btn btn-secondary" href="https://wa.me/5512981694128" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="btn btn-link" href="../assets/Curriculo_Kleber_Carboni.pdf" download>CV (PT-BR PDF)</a>
+          </div>
+        </div>
+
+        <div class="contact-links">
+          <a class="contact-card" href="mailto:kleberherlonsc@gmail.com">
+            <span class="cc-label">Email</span>
+            <span class="cc-val">kleberherlonsc@gmail.com</span>
+          </a>
+          <a class="contact-card" href="tel:+5512981694128">
+            <span class="cc-label">Phone / WhatsApp</span>
+            <span class="cc-val">+55 (12) 98169-4128</span>
+          </a>
+          <a class="contact-card" href="https://www.linkedin.com/in/kleber-herlon-analista-de-dados" target="_blank" rel="noopener">
+            <span class="cc-label">LinkedIn</span>
+            <span class="cc-val">/in/kleber-herlon-analista-de-dados</span>
+          </a>
+          <a class="contact-card" href="https://github.com/KleberHerlon" target="_blank" rel="noopener">
+            <span class="cc-label">GitHub</span>
+            <span class="cc-val">github.com/KleberHerlon</span>
+          </a>
+          <a class="contact-card" href="https://sasyra.com.br" target="_blank" rel="noopener">
+            <span class="cc-label">Live product</span>
+            <span class="cc-val">sasyra.com.br</span>
+          </a>
+          <a class="contact-card" href="../assets/Curriculo_Kleber_Carboni.pdf" download>
+            <span class="cc-label">Resume (Portuguese)</span>
+            <span class="cc-val">Download PT-BR PDF</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-in">
+      <div class="footer-brand">
+        <span class="brand-monogram brand-monogram--light" aria-hidden="true">KC</span>
+        <div>
+          <div class="footer-brand-name">Kleber Carboni</div>
+          <div class="footer-brand-sub">Data Analyst and Physiotherapist · SQL · Power BI · Python</div>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer links">
+        <a href="#sasyra">SASYRA</a>
+        <a href="#data">Data &amp; BI</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+        <a href="../" hreflang="pt-BR" lang="pt-BR">Português</a>
+        <a href="https://sasyra.com.br" target="_blank" rel="noopener">sasyra.com.br</a>
+      </nav>
+
+      <div class="footer-copy">© 2026 Kleber Carboni</div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/main.js" defer></script>
+</body>
+</html>
