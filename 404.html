@@ -1,42 +1,86 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex">
-<title>Endereço atualizado — Kleber Carboni</title>
-<style>
-  :root{color-scheme:dark}
-  *{box-sizing:border-box}
-  body{
-    margin:0;min-height:100vh;display:grid;place-items:center;text-align:center;
-    font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-    background:#06090f;color:#e9eef5;padding:24px;
-  }
-  main{max-width:520px}
-  h1{font-size:clamp(2.6rem,10vw,4.4rem);margin:0 0 6px;letter-spacing:-.04em;color:#07d4ad}
-  h2{font-size:1.15rem;margin:0 0 14px}
-  p{color:#9db0c6;line-height:1.6;margin:0 0 22px}
-  a{
-    display:inline-block;padding:12px 22px;border-radius:11px;text-decoration:none;
-    font-weight:700;font-size:.95rem;color:#06090f;background:#07d4ad;transition:.16s;
-  }
-  a:hover{filter:brightness(1.08)}
-  code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;color:#2ee6c5}
-</style>
-<script>
-(function(){
-  var p = (location.pathname || '').toLowerCase();
-  if(p.indexOf('/portfolio') === 0){ location.replace(location.origin + '/'); }
-})();
-</script>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Página não encontrada — Kleber Carboni</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background: #F7F4EC;
+      color: #1B2420;
+      padding: 24px;
+    }
+    main {
+      max-width: 520px;
+      background: #FCFBF8;
+      border: 1px solid #E2DCD0;
+      border-radius: 20px;
+      padding: 44px 36px;
+      box-shadow: 0 20px 50px -28px rgba(17, 59, 43, 0.2);
+    }
+    h1 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: clamp(3.4rem, 10vw, 4.8rem);
+      line-height: 1;
+      color: #113B2B;
+    }
+    h2 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.7rem;
+      color: #7A6234;
+      margin: 10px 0 14px;
+      font-weight: 600;
+    }
+    p {
+      color: #4E5B55;
+      line-height: 1.6;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      color: #113B2B;
+      background: #EFECE2;
+      padding: 2px 6px;
+      border-radius: 6px;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      padding: 12px 24px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: #F7F4EC;
+      background: #113B2B;
+      transition: background-color 0.18s ease;
+    }
+    a:hover { background: #0B291E; }
+  </style>
+  <script>
+    (function () {
+      var p = (location.pathname || '').toLowerCase();
+      if (p.indexOf('/portfolio') === 0) { location.replace(location.origin + '/'); }
+    })();
+  </script>
 </head>
 <body>
-<main>
-  <h1>404</h1>
-  <h2>O endereço do portfólio mudou</h2>
-  <p>Este projeto agora fica na raiz do domínio: <code>kleberherlon.github.io</code>.</p>
-  <a href="/">Ir para o portfólio</a>
-</main>
+  <main>
+    <h1>404</h1>
+    <h2>Endereço não encontrado</h2>
+    <p>O portfólio principal está na raiz do domínio: <code>kleberherlon.github.io</code>.</p>
+    <a href="/">Ir para o início</a>
+  </main>
 </body>
 </html>
