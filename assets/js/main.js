@@ -103,8 +103,8 @@
     }
   }
 
-  /* ---------- Lightbox acessível para prints de dashboards ---------- */
-  var dashImgs = document.querySelectorAll('.dash-thumb img');
+  /* ---------- Lightbox acessível para prints de dashboards e telas da SASYRA ---------- */
+  var dashImgs = document.querySelectorAll('.dash-thumb img, .screen-shot img');
   if (dashImgs.length) {
     var modal = document.createElement('div');
     modal.className = 'lightbox-modal';

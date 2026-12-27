@@ -339,8 +339,8 @@ button {
 .hero-grid {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1.32fr) minmax(260px, 340px);
-  gap: 40px 64px;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 268px);
+  gap: 36px 56px;
   align-items: start;
 }
 
@@ -425,7 +425,46 @@ button {
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 14px;
-  margin-top: 28px;
+  margin-top: 24px;
+}
+
+.hero-profiles {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  margin-top: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.hero-profiles a {
+  text-decoration: none;
+  color: var(--green);
+  font-weight: 600;
+  border-bottom: 1px solid rgba(158, 130, 76, 0.55);
+  padding-bottom: 1px;
+}
+
+.hero-profiles a:hover {
+  border-bottom-color: var(--green);
+}
+
+.hero-role-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  color: var(--green);
+  background: var(--surface-pure);
+  border: 1px solid var(--border-strong);
+  border-left: 3px solid var(--gold);
+  padding: 6px 12px;
+  border-radius: 6px;
 }
 
 .btn {
@@ -475,10 +514,10 @@ button {
   text-decoration-color: var(--green);
 }
 
-/* ---------- PORTRAIT (Clean, grid-aligned, discreet hairline frame) ---------- */
+/* ---------- PORTRAIT (<= 25% useful desktop width, clean headroom for easy swap) ---------- */
 .portrait-col {
   width: 100%;
-  max-width: 340px;
+  max-width: 268px;
   justify-self: end;
 }
 
@@ -494,15 +533,15 @@ button {
   overflow: hidden;
   border: 1px solid var(--border-strong);
   background: var(--bg-alt);
-  box-shadow: var(--shadow);
+  box-shadow: var(--shadow-sm);
 }
 
 .portrait-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 50% 18%;
-  filter: saturate(0.9) contrast(1.03);
+  object-position: 50% 4%;
+  filter: saturate(0.88) contrast(1.02);
 }
 
 .portrait-frame.has-fallback .portrait-img {
@@ -861,10 +900,51 @@ button {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
   padding: 12px 18px;
   background: var(--bg-alt);
   border-bottom: 1px solid var(--border);
+  flex-wrap: wrap;
+}
+
+.screen-kind {
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 3px 9px;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.screen-kind--real {
+  background: var(--green);
+  color: var(--bg);
+}
+
+.screen-kind--rep {
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  border: 1px solid rgba(158, 130, 76, 0.38);
+}
+
+.screen-shot {
+  padding: 16px;
+  background: var(--surface-pure);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+}
+
+.screen-shot img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  cursor: zoom-in;
+  display: block;
 }
 
 .screen-step {
@@ -2151,11 +2231,33 @@ button {
 @media (max-width: 900px) {
   .hero-grid {
     grid-template-columns: 1fr;
-    gap: 32px;
+    gap: 24px;
   }
   .portrait-col {
-    justify-self: start;
-    max-width: 340px;
+    justify-self: stretch;
+    max-width: 100%;
+    padding-top: 8px;
+    border-top: 1px solid var(--border);
+  }
+  .portrait-figure {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .portrait-frame {
+    width: 82px;
+    flex: none;
+    aspect-ratio: 4 / 5;
+    border-radius: 8px;
+  }
+  .portrait-caption {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    font-size: 0.72rem;
   }
 }
 
@@ -2257,12 +2359,28 @@ button {
   .lang-switch a {
     padding: 4px 8px;
   }
-  .portrait-col {
-    max-width: 100%;
-    justify-self: stretch;
+  .hero {
+    padding: 28px 0 32px;
   }
-  .portrait-frame {
-    aspect-ratio: 4 / 4.35;
+  .hero-title {
+    font-size: 2.75rem;
+  }
+  .hero-pt {
+    font-size: 0.96rem;
+    margin-top: 14px;
+  }
+  .hero-en {
+    font-size: 0.84rem;
+    margin-top: 10px;
+  }
+  .hero-actions {
+    margin-top: 18px;
+    gap: 8px 10px;
+  }
+  .hero-actions .btn-primary,
+  .hero-actions .btn-secondary {
+    padding: 10px 16px;
+    font-size: 0.84rem;
   }
   .sasyra-intro {
     padding: 22px 18px;
